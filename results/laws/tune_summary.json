@@ -1,0 +1,2642 @@
+{
+ "two_level": {
+  "chosen": {
+   "k_far": 0.01,
+   "k_near": 0.09,
+   "g_switch": 15.0
+  },
+  "chosen_zones": 3.0,
+  "chosen_feasible": true,
+  "candidates": [
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 496.6042510800801,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 789.1845689077295,
+      "time": 2371.885416665605
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 810.0625939762049,
+      "time": 2334.8489583323053
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 494.3549272377417,
+      "time": 1161.3229166667031
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 498.8535749224184,
+      "time": 1165.0468750000337
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 200.78432981991486,
+      "time": 447.1250000000332
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 218.04549891774187,
+      "time": 461.98958333336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 6.0,
+    "feasible": false,
+    "failures": 264,
+    "corridor_fuel": 613.77556385189,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 58,
+      "fuel": 923.3116012328802,
+      "time": 2817.9029850731845
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 34,
+      "fuel": 920.4026354923069,
+      "time": 2778.8797468340344
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 107,
+      "fuel": 604.4011733009952,
+      "time": 1563.4352941173204
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 64,
+      "fuel": 623.1499544027848,
+      "time": 1540.984374999694
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 1,
+      "fuel": 198.36800098688502,
+      "time": 449.15706806286084
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 217.44650762137977,
+      "time": 463.78645833337026
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 490.70806499236085,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 793.5152223928538,
+      "time": 2363.182291665613
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 812.7954507224749,
+      "time": 2332.0937499989745
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 486.50864181919314,
+      "time": 1154.8802083333742
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 494.9074881655285,
+      "time": 1161.7343750000362
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 607.5677153324449,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 923.7978904755565,
+      "time": 2533.635416665462
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 922.6871610584036,
+      "time": 2463.1302083321907
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 599.1638196186124,
+      "time": 1225.3072916666472
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 615.9716110462774,
+      "time": 1222.1458333333173
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 492.58233014055827,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 805.447212703191,
+      "time": 2359.223958332283
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 832.5976001843936,
+      "time": 2331.4114583323085
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 479.49674016557896,
+      "time": 1152.8593750000425
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 505.6679201155376,
+      "time": 1160.593750000037
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.005,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 1,
+    "corridor_fuel": 577.6541817917027,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 879.0970515452233,
+      "time": 2489.5104166655015
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 907.1116229978228,
+      "time": 2441.791666665543
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 563.9915769031909,
+      "time": 1199.7500000000034
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 1,
+      "fuel": 591.3167866802147,
+      "time": 1204.7696335078529
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.005,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 460.92663387539716,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 708.7258352141968,
+      "time": 2356.927083332285
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 747.9977932877258,
+      "time": 2328.6718749989773
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 450.782629700276,
+      "time": 1151.786458333376
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 471.0706380505183,
+      "time": 1160.265625000037
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 182.67533555197602,
+      "time": 446.8958333333664
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 200.34814727986554,
+      "time": 461.2864583333697
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 519.5996839282619,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 768.1754883955045,
+      "time": 2487.2343749988377
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 800.6293301496416,
+      "time": 2438.1302083322125
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 514.3450369293713,
+      "time": 1199.5364583333364
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 524.8543309271525,
+      "time": 1205.7499999999984
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 185.4796798268786,
+      "time": 446.4583333333664
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 202.70760164686135,
+      "time": 461.2500000000364
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 461.8880485956713,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 705.5073493798108,
+      "time": 2355.1302083322867
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 750.8525574930189,
+      "time": 2326.630208332313
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 450.6057605757216,
+      "time": 1149.8229166667106
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 473.170336615621,
+      "time": 1159.536458333371
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 522.8105514226185,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 764.1280888693067,
+      "time": 2483.6927083321743
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 799.0805407606252,
+      "time": 2434.0781249988827
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 517.848165270906,
+      "time": 1194.8958333333403
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 527.772937574331,
+      "time": 1203.65625
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 478.9294509608736,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 714.9186705462968,
+      "time": 2355.05729166562
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 768.7709108645446,
+      "time": 2327.4635416656456
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 462.8773744028228,
+      "time": 1148.7916666667115
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 494.9815275189244,
+      "time": 1159.1354166667043
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.01,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 537.1745009859573,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 770.356750287836,
+      "time": 2481.4322916655096
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 808.456447096533,
+      "time": 2432.7552083322175
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 527.1420022413919,
+      "time": 1192.2916666666758
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 547.2069997305226,
+      "time": 1201.0104166666688
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.01,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 496.26088087064295,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 726.531395962331,
+      "time": 2353.166666665622
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 779.742892867831,
+      "time": 2326.906249998979
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 481.59046394200277,
+      "time": 1148.026041666712
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 510.93129779928313,
+      "time": 1159.3229166667043
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 160.82211417323018,
+      "time": 446.0781250000329
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 179.97188441425223,
+      "time": 461.13541666670307
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 15.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 506.46504472262507,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 727.492382461049,
+      "time": 2478.744791665512
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 767.6038715450254,
+      "time": 2432.546874998885
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 493.9426553463789,
+      "time": 1192.5208333333421
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 518.9874340988713,
+      "time": 1201.3645833333355
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 162.5848443507823,
+      "time": 445.53125000003274
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 15.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 180.79732023391867,
+      "time": 460.1510416667027
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 494.7171553515366,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 723.5337063105868,
+      "time": 2352.4583333322894
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 779.1018484718946,
+      "time": 2325.140624998981
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 477.10722191324993,
+      "time": 1146.8072916667127
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 512.3270887898232,
+      "time": 1158.104166666705
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 30.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 509.3602751649104,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 730.448358324422,
+      "time": 2477.4374999988468
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 772.1536630539558,
+      "time": 2432.4895833322175
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 495.15212755431065,
+      "time": 1190.8541666666767
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 523.5684227755102,
+      "time": 1199.9166666666695
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 1,
+    "corridor_fuel": 505.1817484069287,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 730.7017281575245,
+      "time": 2353.0468749989554
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 1,
+      "fuel": 798.9496534344526,
+      "time": 2324.0942408366777
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 480.12786514336716,
+      "time": 1146.5104166667131
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 530.2356316704903,
+      "time": 1158.2552083333717
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 207.50380439430003,
+      "time": 447.77604166669994
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 227.7079388467345,
+      "time": 462.22395833336986
+     }
+    ]
+   },
+   {
+    "params": {
+     "k_far": 0.02,
+     "k_near": 0.09,
+     "g_switch": 60.0
+    },
+    "zones": 6.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 521.1202134661667,
+    "cells": [
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 737.9500650145264,
+      "time": 2478.2447916655124
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 788.0371291692057,
+      "time": 2430.0520833322203
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 505.9834563080556,
+      "time": 1191.3020833333428
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 536.2569706242776,
+      "time": 1199.5937500000034
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 204.73380399349335,
+      "time": 446.9166666666997
+     },
+     {
+      "law": "two_level",
+      "params": {
+       "k_far": 0.02,
+       "k_near": 0.09,
+       "g_switch": 60.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 224.29160263609728,
+      "time": 462.07812500003655
+     }
+    ]
+   }
+  ]
+ },
+ "mpc": {
+  "chosen": {
+   "t_replan": 10.0
+  },
+  "chosen_zones": 1.0,
+  "chosen_feasible": true,
+  "candidates": [
+   {
+    "params": {
+     "t_replan": 10.0
+    },
+    "zones": 1.0,
+    "feasible": true,
+    "failures": 0,
+    "corridor_fuel": 541.2624333077576,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 696.1694959367545,
+      "time": 2310.260416665661
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 797.7967265043,
+      "time": 2309.0677083323285
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 544.715847597758,
+      "time": 1194.250000000009
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 537.8090190177571,
+      "time": 1197.8802083333392
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 131.91791708853575,
+      "time": 488.2864583333758
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 145.24866134881634,
+      "time": 497.65104166671125
+     }
+    ]
+   },
+   {
+    "params": {
+     "t_replan": 10.0
+    },
+    "zones": 3.0,
+    "feasible": false,
+    "failures": 68,
+    "corridor_fuel": 939.2520229998248,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 9,
+      "fuel": 1313.898634034501,
+      "time": 2503.551912567125
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 6,
+      "fuel": 1113.935637892511,
+      "time": 2425.349462364481
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 33,
+      "fuel": 992.6677032937336,
+      "time": 1326.459119496744
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 13,
+      "fuel": 885.8363427059161,
+      "time": 1291.4525139664004
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 115.5295418226216,
+      "time": 477.90000000004005
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 5,
+      "fuel": 119.67773487617956,
+      "time": 486.56149732624533
+     }
+    ]
+   },
+   {
+    "params": {
+     "t_replan": 10.0
+    },
+    "zones": 6.0,
+    "feasible": false,
+    "failures": 535,
+    "corridor_fuel": 815.3601143445537,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 138,
+      "fuel": 1874.5693309708752,
+      "time": 3051.1481481465976
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 85,
+      "fuel": 1877.8738230389736,
+      "time": 2990.906542054486
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 167,
+      "fuel": 717.838837367924,
+      "time": 1542.9599999996922
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 134,
+      "fuel": 912.8813913211833,
+      "time": 1624.327586206515
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 7,
+      "fuel": 106.02839058841178,
+      "time": 483.42702702706833
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 10.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 4,
+      "fuel": 110.04716584756453,
+      "time": 489.8936170213194
+     }
+    ]
+   },
+   {
+    "params": {
+     "t_replan": 30.0
+    },
+    "zones": 1.0,
+    "feasible": false,
+    "failures": 7,
+    "corridor_fuel": 518.3334975866269,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 698.8850672579083,
+      "time": 2307.52083333233
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 802.779702879956,
+      "time": 2314.805263156885
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 519.0187079143469,
+      "time": 1191.6302083333442
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 517.6482872589067,
+      "time": 1195.5631578947448
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 131.74427780960949,
+      "time": 484.77083333337504
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 3,
+      "fuel": 145.11773697001374,
+      "time": 495.6190476190918
+     }
+    ]
+   },
+   {
+    "params": {
+     "t_replan": 30.0
+    },
+    "zones": 3.0,
+    "feasible": false,
+    "failures": 250,
+    "corridor_fuel": 880.0001930953822,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 47,
+      "fuel": 1286.3661677853659,
+      "time": 2490.0206896540035
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 41,
+      "fuel": 1084.891024648204,
+      "time": 2439.0529801313273
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 69,
+      "fuel": 901.3566309481714,
+      "time": 1304.9512195121024
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 43,
+      "fuel": 858.643755242593,
+      "time": 1272.1476510066493
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 24,
+      "fuel": 117.38451684789959,
+      "time": 475.78571428575395
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 26,
+      "fuel": 120.74101483066151,
+      "time": 482.7710843373906
+     }
+    ]
+   },
+   {
+    "params": {
+     "t_replan": 30.0
+    },
+    "zones": 6.0,
+    "feasible": false,
+    "failures": 569,
+    "corridor_fuel": 1012.6147225510099,
+    "cells": [
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 142,
+      "fuel": 1900.194601975743,
+      "time": 3036.4999999984575
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 89,
+      "fuel": 1838.0228434049366,
+      "time": 2901.5436893188776
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 155,
+      "fuel": 940.1124601224648,
+      "time": 1583.8918918915467
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 131,
+      "fuel": 1085.116984979555,
+      "time": 1599.9672131143946
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 28,
+      "fuel": 109.4067059978702,
+      "time": 484.19512195126106
+     },
+     {
+      "law": "mpc",
+      "params": {
+       "t_replan": 30.0
+      },
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 24,
+      "fuel": 111.08056580380261,
+      "time": 487.22619047623266
+     }
+    ]
+   }
+  ]
+ },
+ "zem": {
+  "chosen": {},
+  "chosen_zones": 1.0,
+  "chosen_feasible": true,
+  "candidates": [
+   {
+    "params": {},
+    "zones": 1.0,
+    "feasible": true,
+    "failures": 1,
+    "corridor_fuel": 433.41172513238666,
+    "cells": [
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 694.1691438226057,
+      "time": 2302.572916665668
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 799.0566412422382,
+      "time": 2312.635416665659
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 414.8516136917415,
+      "time": 1189.4218750000125
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 451.9718365730319,
+      "time": 1201.229166666669
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 128.91263161446665,
+      "time": 492.45312500004337
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 1.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 1,
+      "fuel": 141.55011058237503,
+      "time": 499.7068062827676
+     }
+    ]
+   },
+   {
+    "params": {},
+    "zones": 3.0,
+    "feasible": true,
+    "failures": 5,
+    "corridor_fuel": 444.9948398285018,
+    "cells": [
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 685.1305473059546,
+      "time": 2353.4218749989554
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 707.180717802693,
+      "time": 2325.401041665647
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 1,
+      "fuel": 445.97617904281293,
+      "time": 1201.8115183246064
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 0,
+      "fuel": 444.0135006141907,
+      "time": 1204.7812499999973
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 113.66591780792453,
+      "time": 470.4631578947753
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 3.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 118.39266246846103,
+      "time": 479.27368421056667
+     }
+    ]
+   },
+   {
+    "params": {},
+    "zones": 6.0,
+    "feasible": false,
+    "failures": 228,
+    "corridor_fuel": 694.7795971591045,
+    "cells": [
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 103,
+      "fuel": 1150.8278635772551,
+      "time": 2564.4606741560665
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "approach",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 36,
+      "fuel": 1102.698392052466,
+      "time": 2472.4230769219253
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 66,
+      "fuel": 704.00332222044,
+      "time": 1307.7698412697468
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "corridor",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 18,
+      "fuel": 685.5558720977689,
+      "time": 1316.6609195401277
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 0.0,
+      "episodes": 192,
+      "failures": 2,
+      "fuel": 107.30498668644907,
+      "time": 472.7947368421442
+     },
+     {
+      "law": "zem",
+      "params": {},
+      "zones": 6.0,
+      "preset": "final",
+      "nav": 1.0,
+      "episodes": 192,
+      "failures": 3,
+      "fuel": 112.09274138907543,
+      "time": 483.61904761908903
+     }
+    ]
+   }
+  ]
+ }
+}

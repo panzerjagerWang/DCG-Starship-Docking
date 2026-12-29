@@ -1,0 +1,16 @@
+{
+ "envs": 8,
+ "n_steps": 150,
+ "minibatches": 1,
+ "epochs": 30,
+ "lr": 5e-05,
+ "gamma": 0.968559,
+ "lam": 0.928544,
+ "clip": 0.3,
+ "kl": null,
+ "obs": "fixed",
+ "reward_norm": false,
+ "config": "afrl",
+ "steps": 10000000,
+ "seed": 1
+}

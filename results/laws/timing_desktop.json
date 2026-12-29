@@ -1,0 +1,69 @@
+{
+ "host": {
+  "node": "desktop",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "numpy": "2.3.1",
+  "scipy": "1.17.0",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "affinity": [
+   15
+  ]
+ },
+ "preset": "corridor",
+ "seed": 101,
+ "flights": 2,
+ "period_ms": 1000.0,
+ "laws": {
+  "Default fixed gain": {
+   "n": 1711,
+   "median_ms": 0.11173,
+   "p99_ms": 0.218062,
+   "max_ms": 0.358678,
+   "over_period": 0.0
+  },
+  "Tuned fixed gain": {
+   "n": 2298,
+   "median_ms": 0.113211,
+   "p99_ms": 0.203285,
+   "max_ms": 0.295457,
+   "over_period": 0.0
+  },
+  "Two-level gain": {
+   "n": 2291,
+   "median_ms": 0.124692,
+   "p99_ms": 0.218086,
+   "max_ms": 3.279267,
+   "over_period": 0.0
+  },
+  "ZEM/ZEV": {
+   "n": 2453,
+   "median_ms": 0.158921,
+   "p99_ms": 0.272842,
+   "max_ms": 0.425055,
+   "over_period": 0.0
+  },
+  "Predictive": {
+   "n": 2445,
+   "median_ms": 0.173441,
+   "p99_ms": 4.61785,
+   "max_ms": 33.129222,
+   "over_period": 0.0,
+   "lp": {
+    "n": 245,
+    "median_ms": 3.131552,
+    "p99_ms": 5.765245,
+    "max_ms": 32.671678,
+    "over_period": 0.0
+   }
+  },
+  "DCG": {
+   "n": 2401,
+   "median_ms": 0.115945,
+   "p99_ms": 0.217149,
+   "max_ms": 0.311405,
+   "over_period": 0.0
+  }
+ },
+ "dcg_kernel_us": 0.988750435
+}

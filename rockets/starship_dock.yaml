@@ -1,0 +1,32 @@
+# Starship upper stage on orbit, configured for a nose-first docking.
+# Public figures: 52 m long, 9 m diameter (Starship HLS / V3), about 100 t dry
+# (sources disagree: 85-100 t). The residual propellant, the payload, the stations
+# of the thrusters and their thrust are assumptions of this project: no thrust
+# figure for Starship's cold-gas RCS has been published. The catalogue's cold-gas
+# thruster (900 N, Isp 70 s) is used; the docking interface sits on the nose tip.
+name: Starship-Dock
+description: >
+  Starship upper stage in low Earth orbit with an IDSS docking interface on the
+  nose tip: engines off, residual methalox in the main tanks, nitrogen cold-gas RCS
+  at a forward and an aft station.
+stages:
+  - name: ship
+    length: 52.0
+    diameter: 9.0
+    structure_mass: 80000
+    color: "#c0c4c8"
+    tanks: {type: methalox, mass: 60000, capacity: 1200000, bottom: 4.0}
+    engines:
+      - {type: nz-m2, count: 3, layout: ring, ring_radius: 1.0, azimuth_deg: 60, mount_station: 3.0, gimbal: all}
+      - {type: nz-m2v, count: 3, layout: ring, ring_radius: 3.3, mount_station: 3.0, gimbal: none}
+    groups: {sl: [0, 1, 2], vac: [3, 4, 5]}
+    fins:
+      - {kind: flap, count: 2, station: 8.0, span: 4.0, chord: 12.0, azimuths_deg: [90, 270], mass: 3000,
+         max_deflection_deg: 45, rate_deg_s: 20}
+      - {kind: flap, count: 2, station: 44.0, span: 3.0, chord: 8.0, azimuths_deg: [90, 270], mass: 2000,
+         max_deflection_deg: 45, rate_deg_s: 20}
+    rcs: {type: cold_gas_n2, thrust: 900, isp: 70, stations: [46.0, 6.0], propellant_mass: 3000, mass: 1500}
+    nose: {shape: ogive, length: 12.0}
+payload:
+  items:
+    - {name: cargo, mass: 40000, length: 8.0, diameter: 8.0}

@@ -1,0 +1,193 @@
+{
+ "dcg": {
+  "n": 1000,
+  "success": 1.0,
+  "dv": 0.9270843610061177,
+  "t": 1106.743,
+  "viol": 0.14234884793253164,
+  "status": {
+   "Success": 1000
+  }
+ },
+ "fixed": {
+  "n": 1000,
+  "success": 1.0,
+  "dv": 0.9701363333416714,
+  "t": 1042.924,
+  "viol": 0.04293436708450007,
+  "status": {
+   "Success": 1000
+  }
+ },
+ "params": {
+  "dcg": {
+   "a_b": 0.0005,
+   "k_max": 0.09,
+   "k_v": 0.07,
+   "w_far": 0.5,
+   "law": "dcg",
+   "v_far": 0.12,
+   "v_c": 0.12,
+   "w_near": 0.5
+  },
+  "fixed": {
+   "a_b": 0.0005,
+   "k_lat": 0.005,
+   "k_v": 0.8,
+   "w_far": 0.25,
+   "law": "fixed",
+   "v_far": 0.12,
+   "v_c": 0.12,
+   "w_near": 0.25
+  }
+ },
+ "save": {
+  "fixed": {
+   "pct": 4.43772394208344,
+   "pairs": 1000,
+   "below": 82.3,
+   "diff": 0.04305197233555375,
+   "lo": 0.040163500407624154,
+   "hi": 0.04594044426348335
+  }
+ },
+ "starts": {
+  "fast": 42.699999999999996,
+  "cost": 0.6797419588290536,
+  "share": 73.3203996766124
+ },
+ "excess": {
+  "dcg": {
+   "last_s": 7,
+   "shown_s": 7,
+   "offset": 7.868480000009334,
+   "episodes": 40
+  },
+  "fixed": {
+   "last_s": 3,
+   "shown_s": 3,
+   "offset": 0.49447984853496085,
+   "episodes": 40
+  }
+ },
+ "shown": 10,
+ "check": {
+  "dv": 5.5611313110048854e-08,
+  "n": 10,
+  "laws": 2
+ },
+ "val": {
+  "dcg": {
+   "success": 1.0,
+   "dv": 0.9022233293022285,
+   "t": 1135.215,
+   "configs": 2676
+  },
+  "fixed": {
+   "success": 1.0,
+   "dv": 0.944644762002427,
+   "t": 1065.36,
+   "configs": 3324
+  }
+ },
+ "ppo_val": {
+  "runs": {
+   "ppo_s1": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 0.5808951496824034,
+    "status": {
+     "Max Velocity Violation": 4,
+     "Timeout": 196
+    }
+   },
+   "ppo_s2": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 0.3865834661970628,
+    "status": {
+     "Timeout": 200
+    }
+   },
+   "ppo_s3": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 3.171529272805228,
+    "status": {
+     "Max Velocity Violation": 118,
+     "Timeout": 82
+    }
+   },
+   "ppo_afrl_s1": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 1.170955124528474,
+    "status": {
+     "Max Velocity Violation": 41,
+     "Timeout": 159
+    }
+   },
+   "ppo_afrl_s2": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 0.4110994768498583,
+    "status": {
+     "Max Velocity Violation": 11,
+     "Timeout": 189
+    }
+   },
+   "ppo_afrl_s3": {
+    "n": 200,
+    "success": 0.0,
+    "dv": null,
+    "t": null,
+    "viol": 0.10676471932116778,
+    "status": {
+     "Timeout": 200
+    }
+   }
+  },
+  "episodes": 1200,
+  "docked": 0,
+  "status": {
+   "Max Velocity Violation": 174,
+   "Timeout": 1026
+  }
+ },
+ "train": {
+  "ppo_s1": {
+   "steps": 20004864,
+   "seconds": 6674
+  },
+  "ppo_s2": {
+   "steps": 20004864,
+   "seconds": 7375
+  },
+  "ppo_s3": {
+   "steps": 20004864,
+   "seconds": 7224
+  },
+  "ppo_afrl_s1": {
+   "steps": 10000800,
+   "seconds": 17596
+  },
+  "ppo_afrl_s2": {
+   "steps": 10000800,
+   "seconds": 17577
+  },
+  "ppo_afrl_s3": {
+   "steps": 10000800,
+   "seconds": 16989
+  }
+ }
+}

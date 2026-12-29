@@ -1,0 +1,122 @@
+{
+ "arms": {
+  "two_level": {
+   "k_lat": 0.09,
+   "deadband": 3.0,
+   "deadband_near": 2.0,
+   "deadband_cap": 0.5,
+   "law": "two_level",
+   "law_params": {
+    "k_far": 0.01,
+    "k_near": 0.09,
+    "g_switch": 15.0
+   }
+  },
+  "zem": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "zem",
+   "law_params": {}
+  },
+  "mpc": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "mpc",
+   "law_params": {
+    "t_replan": 10.0
+   }
+  },
+  "fixed_uni": {
+   "k_lat": 0.04,
+   "bearing": 0.0,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0
+  },
+  "fixed_split": {
+   "k_lat": 0.04,
+   "bearing": 0.0,
+   "deadband": 6.0,
+   "deadband_near": 2.0,
+   "deadband_cap": 0.5
+  },
+  "two_level_uni": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "two_level",
+   "law_params": {
+    "k_far": 0.01,
+    "k_near": 0.09,
+    "g_switch": 15.0
+   }
+  },
+  "two_level_split": {
+   "k_lat": 0.09,
+   "deadband": 6.0,
+   "deadband_near": 2.0,
+   "deadband_cap": 0.5,
+   "law": "two_level",
+   "law_params": {
+    "k_far": 0.01,
+    "k_near": 0.09,
+    "g_switch": 15.0
+   }
+  },
+  "zem_uni": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "zem",
+   "law_params": {}
+  },
+  "zem_split": {
+   "k_lat": 0.09,
+   "deadband": 6.0,
+   "deadband_near": 2.0,
+   "deadband_cap": 0.5,
+   "law": "zem",
+   "law_params": {}
+  },
+  "mpc_uni": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "mpc",
+   "law_params": {
+    "t_replan": 10.0
+   }
+  },
+  "mpc_split": {
+   "k_lat": 0.09,
+   "deadband": 6.0,
+   "deadband_near": 2.0,
+   "deadband_cap": 0.5,
+   "law": "mpc",
+   "law_params": {
+    "t_replan": 10.0
+   }
+  },
+  "zem_profile": {
+   "k_lat": 0.09,
+   "deadband": 1.0,
+   "deadband_near": 0.0,
+   "deadband_cap": 1.0,
+   "law": "zem",
+   "law_params": {
+    "tgo": "profile"
+   }
+  }
+ },
+ "same_as": {
+  "zem_uni": "zem",
+  "mpc_uni": "mpc"
+ }
+}

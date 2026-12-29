@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deferred-Correction Guidance for Low-Nitrogen Docking of a Starship-Class Vehicle with the International Space Station</title>
+<meta name="description" content="A docking guidance law that defers lateral corrections toward the port and saves nitrogen for a heavy ship.">
+<meta property="og:title" content="Deferred-Correction Guidance for Low-Nitrogen Docking of a Starship-Class Vehicle with the International Space Station">
+<meta property="og:description" content="A docking guidance law that defers lateral corrections toward the port and saves nitrogen for a heavy ship.">
+<meta property="og:image" content="https://panzerjagerwang.github.io/DCG-Starship-Docking/video/poster.jpg">
+<style>
+:root{--bg:#fbfbfa;--fg:#1c2430;--mut:#5b6675;--card:#fff;--line:#dfe3e8;--acc:#0b6e99;--acc2:#e8f3f8;--gcm:#c8553d;--warn:#fff4d6;--warnl:#e6c767}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151b;--fg:#e6eaef;--mut:#9aa6b4;--card:#171e26;--line:#2a3441;--acc:#6cc4ea;--acc2:#12303d;--gcm:#ef8a6f;--warn:#3a3118;--warnl:#7a6525}}
+:root[data-theme="dark"]{--bg:#10151b;--fg:#e6eaef;--mut:#9aa6b4;--card:#171e26;--line:#2a3441;--acc:#6cc4ea;--acc2:#12303d;--gcm:#ef8a6f;--warn:#3a3118;--warnl:#7a6525}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;margin:0 0 12px}
+.authors{color:var(--mut);margin:0}
+.authors b{color:var(--fg);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btns a,.btns span{padding:8px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btns span{border-color:var(--line);color:var(--mut);font-weight:500}
+.btns a:hover{background:var(--acc2)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:10px 16px;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--acc)}
+section{padding:34px 0 6px}
+h2{font-size:1.4rem;margin:0 0 12px}
+h3{font-size:1.05rem;margin:22px 0 6px}
+figure{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+figure img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:4px}
+figcaption{color:var(--mut);font-size:.9rem;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.stat b{display:block;font-size:1.7rem;color:var(--gcm);line-height:1.2}
+.stat span{color:var(--mut);font-size:.9rem}
+table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);font-size:.93rem}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--acc2)}
+tr.ours td{font-weight:700;color:var(--gcm)}
+tr.grp td{background:var(--bg);font-weight:600;color:var(--mut);font-size:.88rem}
+.tblwrap{overflow-x:auto;margin:12px 0}
+.note{background:var(--warn);border:1px solid var(--warnl);border-radius:10px;padding:12px 14px;margin:16px 0}
+.eq{text-align:center;font-size:1.1rem;margin:14px 0;overflow-x:auto;white-space:nowrap;font-family:"Times New Roman",Times,serif}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.88rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto}
+footer{padding:30px 0 50px;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line);margin-top:34px}
+.theme{float:right;background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:4px 10px;cursor:pointer}
+.muted{color:var(--mut)}
+video{width:100%;border-radius:8px;background:#000}
+
+figure.narrow{max-width:720px;margin-left:auto;margin-right:auto}
+table.text th,table.text td{text-align:left}
+main a,footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<button class="theme" id="theme" aria-label="Toggle theme">Theme</button>
+<h1>Deferred-Correction Guidance for Low-Nitrogen Docking of a Starship-Class Vehicle with the International Space Station</h1>
+<p class="authors">Jiaqing Wang</p>
+<p class="authors" style="font-size:.9rem;margin-top:6px">State Key Laboratory of Submarine Geoscience, the Key Laboratory of Polar Ecosystem and Climate Change, Ministry of Education, Shanghai Key Laboratory of Polar Life and Environment Sciences, and the School of Oceanography, Shanghai Jiao Tong University, Shanghai 200240, China<br>jiaqing.wang@sjtu.edu.cn</p>
+<div class="btns"><a href="paper/DCG.pdf">Paper (PDF)</a><a href="https://github.com/panzerjagerWang/DCG-Starship-Docking">Code</a><a href="#video">Video</a><a href="#results">Results</a></div>
+</div></header>
+<nav><div class="wrap"><a href="#overview">Overview</a><a href="#video">Video</a><a href="#method">Method</a><a href="#results">Results</a><a href="#limits">Limitations</a><a href="#repro">Reproduce</a><a href="#citation">Citation</a></div></nav>
+<main class="wrap">
+<section id="overview"><h2>Abstract</h2>
+<p>A Starship-class upper stage that docks with the International Space Station should spend little nitrogen, because 1 m/s of velocity change at 200 t costs about 290 kg. However, fixed-gain docking laws spend nitrogen on navigation errors because they make most lateral corrections early, where these errors are largest. Therefore, we propose the Deferred-Correction Guidance law to move these corrections toward the port. Its lateral gain is the closing rate over the distance, so the ship corrects only as fast as the remaining approach requires. Its thruster dead zones stay wide far from the port and narrow near it, where the contact limits apply. We prove that the lateral offset is input-to-state stable from the navigation and tracking errors with a bound whose range-proportional part vanishes at the port. From 150 to 260 m in a six-degree-of-freedom simulation, the law docked all 384 test flights with 341 kg of nitrogen against 462 kg for the closest of six comparison laws. The law also used less nitrogen than reinforcement learning policies on every start set. These results show that deferred lateral corrections save much of the docking nitrogen of a heavy ship.</p>
+<div class="grid"><div class="stat"><b>341 kg</b><span>mean nitrogen from 150 to 260 m, against 462 kg for the closest of six comparison laws</span></div><div class="stat"><b>384 / 384</b><span>test flights docked from each of the three start sets</span></div><div class="stat"><b>&minus;41%</b><span>nitrogen against the tuned fixed-gain law from 150 to 260 m</span></div><div class="stat"><b>+44%</b><span>flight time against the default law, the price of the saving</span></div></div>
+<figure class=narrow><img src="img/concept.jpg" alt="DCG against a fixed-gain law. (a) Two logged flights at 319 s seen from above. (b) The lateral gain of a 200 t ship agai" loading="lazy"><figcaption>DCG against a fixed-gain law. (a) Two logged flights at 319 s seen from above. (b) The lateral gain of a 200 t ship against the distance to the port plane. (c) Mean nitrogen from 150 to 260 m with the minimum-nitrogen floor at the flight time of DCG.</figcaption></figure>
+</section>
+<section id="video"><h2>Video</h2><video controls preload="metadata" poster="video/poster.jpg"><source src="video/DCG_video.mp4" type="video/mp4"></video><p class="muted" style="font-size:.9rem">Narrated video, 3 min 2 s, with a synthetic voice and English subtitles. The scenes are path-traced renders of logged simulation flights.</p></section>
+<section id="method"><h2>Method</h2>
+<p>A Starship-class upper stage docks at about 200 t, and 1 m/s of velocity change costs about 290 kg of nitrogen. Navigation errors grow with range, so early lateral corrections spend nitrogen on noise. DCG sets the lateral gain to the closing rate over the distance, <i>k</i>(<i>g</i>) = min{<i>c v</i><sub>des</sub>(<i>g</i>)/<i>g</i>, <i>k</i><sub>max</sub>}. The gain stays small far out and rises near the port. The thruster dead zones are wide far from the port and narrow near it, where the contact limits apply.</p>
+<figure><img src="img/loop.jpg" alt="The docking control loop. The two blue blocks are the parts that DCG changes." loading="lazy"><figcaption>The docking control loop. The two blue blocks are the parts that DCG changes.</figcaption></figure><figure class=narrow><img src="img/forces.jpg" alt="The logged forces on the DCG ship at 720 s and 21 m from the port. Each arrow is a mean over 10 s of a force that acts a" loading="lazy"><figcaption>The logged forces on the DCG ship at 720 s and 21 m from the port. Each arrow is a mean over 10 s of a force that acts at the center of mass.</figcaption></figure>
+</section>
+<section id="results"><h2>Results</h2>
+<h3>Test flights at nominal conditions</h3>
+<p>Success rate S in percent and mean nitrogen N of docked flights in kg on held-out test seeds, for three start sets. The guidance laws flew 384 flights per start set. The learned laws are pooled over their training seeds.</p>
+<div class="tblwrap"><table><thead><tr><th>Law</th><th>S, 15 to 30 m</th><th>N</th><th>S, 150 to 260 m</th><th>N</th><th>S, 300 to 800 m</th><th>N</th></tr></thead><tbody>
+<tr><td>Default fixed gain</td><td>100.0</td><td>250</td><td>100.0</td><td>1046</td><td>99.7</td><td>1450</td></tr>
+<tr><td>Tuned fixed gain</td><td>99.5</td><td>171</td><td>99.7</td><td>579</td><td>98.7</td><td>917</td></tr>
+<tr><td>Two-level gain</td><td>100.0</td><td>207</td><td>100.0</td><td>485</td><td>100.0</td><td>773</td></tr>
+<tr><td>ZEM/ZEV</td><td>99.5</td><td>147</td><td>100.0</td><td>462</td><td>100.0</td><td>840</td></tr>
+<tr><td>Predictive</td><td>99.7</td><td>156</td><td>99.5</td><td>547</td><td>99.7</td><td>836</td></tr>
+<tr><td>ZEM/ZEV, profile time</td><td>81.8</td><td>153</td><td>46.1</td><td>1492</td><td>22.4</td><td>1964</td></tr>
+<tr><td>Residual PPO on default</td><td>99.9</td><td>231</td><td>100.0</td><td>1003</td><td>99.6</td><td>1442</td></tr>
+<tr><td>Residual PPO on DCG</td><td>99.9</td><td>144</td><td>99.9</td><td>360</td><td>100.0</td><td>718</td></tr>
+<tr><td>End-to-end PPO</td><td>96.0</td><td>224</td><td>95.5</td><td>1001</td><td>79.2</td><td>1639</td></tr>
+<tr class=ours><td>DCG</td><td>100.0</td><td>122</td><td>100.0</td><td>341</td><td>100.0</td><td>693</td></tr>
+</tbody></table></div><figure><img src="img/flight.jpg" alt="One logged flight from 181 m on test seed 101 under DCG and the tuned law. The four pictures render the log at the marke" loading="lazy"><figcaption>One logged flight from 181 m on test seed 101 under DCG and the tuned law. The four pictures render the log at the marked times. The plots show the lateral offset, the lateral speed and the cumulative nitrogen.</figcaption></figure><figure class=narrow><img src="img/paths.jpg" alt="Flown paths from 150 to 260 m on 96 logged flights. (a) Median lateral offset with the closed form. (b) Mean lateral spe" loading="lazy"><figcaption>Flown paths from 150 to 260 m on 96 logged flights. (a) Median lateral offset with the closed form. (b) Mean lateral speed. (c) Share of control steps with a lateral demand after the dead zone. (d) Mean cumulative nitrogen.</figcaption></figure>
+</section>
+<section id="limits"><h2>Limitations</h2>
+<ul>
+<li>All results come from one simulator and one vehicle with assumed values for the thrusters, the nitrogen load and the cone angle.</li>
+<li>The contact limits were extended from vehicles of 5 to 25 t to this ship by a reduced-mass scaling.</li>
+<li>The navigation errors are statistics that stand in for a lidar and camera pipeline.</li>
+<li>The model omits plume loads on the station, and the slosh model has one lateral mode per tank.</li>
+<li>DCG flies 44% longer than the default law from 150 to 260 m. Passive abort and free drift over this longer approach were not evaluated.</li>
+<li>At three times the design navigation errors, the success rate falls to between 64 and 70%, near the limit that the position solution sets.</li>
+</ul>
+</section>
+<section id="repro"><h2>Reproduce</h2>
+<pre><code>git clone https://github.com/panzerjagerWang/DCG-Starship-Docking &amp;&amp; cd DCG-Starship-Docking
+pip install -r requirements.txt
+./intouch.sh test -q tests
+# numbers of the paper from the flight records, and its paired tests
+./intouch.sh scripts/flight_numbers.py results/flights flight_numbers.json
+./intouch.sh scripts/paired_stats.py results/flights results/laws/test stats.json
+# fly the test flights again (hours)
+bash scripts/eval_flights.sh</code></pre>
+<p>The records of all test flights, the trained policies and the test families, written down before the flights they judge, are in <a href="https://github.com/panzerjagerWang/DCG-Starship-Docking/tree/main/results">results/</a> and <a href="https://github.com/panzerjagerWang/DCG-Starship-Docking/blob/main/docs/test_families.md">docs/test_families.md</a>. The code is under the BSD-3-Clause license.</p>
+</section>
+<section id="citation"><h2>Citation</h2>
+<pre><code>@misc{wang2026dcg,
+  title  = {Deferred-Correction Guidance for Low-Nitrogen Docking of a Starship-Class Vehicle with the International Space Station},
+  author = {Wang, Jiaqing},
+  year   = {2026},
+  note   = {Preprint. https://panzerjagerwang.github.io/DCG-Starship-Docking/}
+}</code></pre>
+</section>
+</main>
+<footer><div class="wrap">Earth imagery: NASA Blue Marble. Cloud cover after Solar System Scope, CC BY 4.0. This work is not affiliated with NASA or SpaceX.</div></footer>
+<script>
+(function(){const r=document.documentElement,b=document.getElementById('theme');const s=localStorage.getItem('theme');if(s)r.dataset.theme=s;
+b.addEventListener('click',()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark';localStorage.setItem('theme',r.dataset.theme);});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3920 @@
+{
+ "episodes": 384,
+ "success": 0.6796875,
+ "per_seed": [
+  0.6640625,
+  0.6640625,
+  0.7109375
+ ],
+ "outcomes": {
+  "running": 0,
+  "success": 261,
+  "collision": 0,
+  "timeout": 0,
+  "bad_contact": 123,
+  "keep_out": 0,
+  "lost": 0
+ },
+ "flights": [
+  {
+   "seed": 101,
+   "env": 0,
+   "outcome": "bad_contact",
+   "fuel": 245.27,
+   "time": 428.0,
+   "start_d": 16.71,
+   "rcs0": 2716.4,
+   "rcs_end": 2471.1
+  },
+  {
+   "seed": 101,
+   "env": 1,
+   "outcome": "success",
+   "fuel": 377.33,
+   "time": 464.0,
+   "start_d": 21.42,
+   "rcs0": 2355.8,
+   "rcs_end": 1978.5
+  },
+  {
+   "seed": 101,
+   "env": 2,
+   "outcome": "success",
+   "fuel": 409.99,
+   "time": 461.0,
+   "start_d": 25.28,
+   "rcs0": 2162.4,
+   "rcs_end": 1752.4
+  },
+  {
+   "seed": 101,
+   "env": 3,
+   "outcome": "success",
+   "fuel": 421.54,
+   "time": 444.0,
+   "start_d": 21.66,
+   "rcs0": 2030.9,
+   "rcs_end": 1609.4
+  },
+  {
+   "seed": 101,
+   "env": 4,
+   "outcome": "success",
+   "fuel": 317.83,
+   "time": 460.0,
+   "start_d": 19.09,
+   "rcs0": 2921.6,
+   "rcs_end": 2603.7
+  },
+  {
+   "seed": 101,
+   "env": 5,
+   "outcome": "success",
+   "fuel": 470.13,
+   "time": 507.0,
+   "start_d": 23.56,
+   "rcs0": 2294.4,
+   "rcs_end": 1824.3
+  },
+  {
+   "seed": 101,
+   "env": 6,
+   "outcome": "bad_contact",
+   "fuel": 344.55,
+   "time": 455.0,
+   "start_d": 24.0,
+   "rcs0": 2995.3,
+   "rcs_end": 2650.7
+  },
+  {
+   "seed": 101,
+   "env": 7,
+   "outcome": "success",
+   "fuel": 217.54,
+   "time": 386.0,
+   "start_d": 15.59,
+   "rcs0": 2368.2,
+   "rcs_end": 2150.6
+  },
+  {
+   "seed": 101,
+   "env": 8,
+   "outcome": "bad_contact",
+   "fuel": 397.15,
+   "time": 496.0,
+   "start_d": 24.0,
+   "rcs0": 2963.4,
+   "rcs_end": 2566.3
+  },
+  {
+   "seed": 101,
+   "env": 9,
+   "outcome": "success",
+   "fuel": 261.13,
+   "time": 414.0,
+   "start_d": 16.5,
+   "rcs0": 2503.7,
+   "rcs_end": 2242.6
+  },
+  {
+   "seed": 101,
+   "env": 10,
+   "outcome": "success",
+   "fuel": 317.74,
+   "time": 457.0,
+   "start_d": 15.71,
+   "rcs0": 2161.9,
+   "rcs_end": 1844.2
+  },
+  {
+   "seed": 101,
+   "env": 11,
+   "outcome": "success",
+   "fuel": 343.11,
+   "time": 409.0,
+   "start_d": 21.45,
+   "rcs0": 2771.6,
+   "rcs_end": 2428.5
+  },
+  {
+   "seed": 101,
+   "env": 12,
+   "outcome": "bad_contact",
+   "fuel": 326.03,
+   "time": 458.0,
+   "start_d": 16.09,
+   "rcs0": 2165.8,
+   "rcs_end": 1839.8
+  },
+  {
+   "seed": 101,
+   "env": 13,
+   "outcome": "bad_contact",
+   "fuel": 291.99,
+   "time": 458.0,
+   "start_d": 16.5,
+   "rcs0": 2808.7,
+   "rcs_end": 2516.7
+  },
+  {
+   "seed": 101,
+   "env": 14,
+   "outcome": "success",
+   "fuel": 304.77,
+   "time": 449.0,
+   "start_d": 21.42,
+   "rcs0": 2608.5,
+   "rcs_end": 2303.7
+  },
+  {
+   "seed": 101,
+   "env": 15,
+   "outcome": "success",
+   "fuel": 449.38,
+   "time": 505.0,
+   "start_d": 24.23,
+   "rcs0": 2211.2,
+   "rcs_end": 1761.8
+  },
+  {
+   "seed": 101,
+   "env": 16,
+   "outcome": "success",
+   "fuel": 364.69,
+   "time": 495.0,
+   "start_d": 22.37,
+   "rcs0": 2470.4,
+   "rcs_end": 2105.8
+  },
+  {
+   "seed": 101,
+   "env": 17,
+   "outcome": "success",
+   "fuel": 222.15,
+   "time": 437.0,
+   "start_d": 15.64,
+   "rcs0": 2314.8,
+   "rcs_end": 2092.6
+  },
+  {
+   "seed": 101,
+   "env": 18,
+   "outcome": "bad_contact",
+   "fuel": 384.89,
+   "time": 491.0,
+   "start_d": 27.48,
+   "rcs0": 1896.1,
+   "rcs_end": 1511.3
+  },
+  {
+   "seed": 101,
+   "env": 19,
+   "outcome": "success",
+   "fuel": 336.38,
+   "time": 492.0,
+   "start_d": 29.16,
+   "rcs0": 2987.0,
+   "rcs_end": 2650.6
+  },
+  {
+   "seed": 101,
+   "env": 20,
+   "outcome": "bad_contact",
+   "fuel": 268.51,
+   "time": 428.0,
+   "start_d": 17.4,
+   "rcs0": 1931.1,
+   "rcs_end": 1662.6
+  },
+  {
+   "seed": 101,
+   "env": 21,
+   "outcome": "success",
+   "fuel": 354.13,
+   "time": 434.0,
+   "start_d": 16.92,
+   "rcs0": 2399.3,
+   "rcs_end": 2045.2
+  },
+  {
+   "seed": 101,
+   "env": 22,
+   "outcome": "success",
+   "fuel": 269.84,
+   "time": 485.0,
+   "start_d": 20.71,
+   "rcs0": 2708.0,
+   "rcs_end": 2438.1
+  },
+  {
+   "seed": 101,
+   "env": 23,
+   "outcome": "bad_contact",
+   "fuel": 248.5,
+   "time": 427.0,
+   "start_d": 17.35,
+   "rcs0": 2719.1,
+   "rcs_end": 2470.6
+  },
+  {
+   "seed": 101,
+   "env": 24,
+   "outcome": "success",
+   "fuel": 397.93,
+   "time": 488.0,
+   "start_d": 18.6,
+   "rcs0": 2188.5,
+   "rcs_end": 1790.5
+  },
+  {
+   "seed": 101,
+   "env": 25,
+   "outcome": "success",
+   "fuel": 205.49,
+   "time": 417.0,
+   "start_d": 20.47,
+   "rcs0": 2627.7,
+   "rcs_end": 2422.2
+  },
+  {
+   "seed": 101,
+   "env": 26,
+   "outcome": "success",
+   "fuel": 390.66,
+   "time": 458.0,
+   "start_d": 25.85,
+   "rcs0": 2108.1,
+   "rcs_end": 1717.5
+  },
+  {
+   "seed": 101,
+   "env": 27,
+   "outcome": "bad_contact",
+   "fuel": 317.14,
+   "time": 454.0,
+   "start_d": 25.46,
+   "rcs0": 2411.3,
+   "rcs_end": 2094.2
+  },
+  {
+   "seed": 101,
+   "env": 28,
+   "outcome": "success",
+   "fuel": 371.41,
+   "time": 451.0,
+   "start_d": 22.77,
+   "rcs0": 2156.0,
+   "rcs_end": 1784.6
+  },
+  {
+   "seed": 101,
+   "env": 29,
+   "outcome": "success",
+   "fuel": 629.04,
+   "time": 487.0,
+   "start_d": 28.0,
+   "rcs0": 2634.4,
+   "rcs_end": 2005.3
+  },
+  {
+   "seed": 101,
+   "env": 30,
+   "outcome": "success",
+   "fuel": 327.04,
+   "time": 449.0,
+   "start_d": 20.84,
+   "rcs0": 2120.4,
+   "rcs_end": 1793.4
+  },
+  {
+   "seed": 101,
+   "env": 31,
+   "outcome": "success",
+   "fuel": 397.37,
+   "time": 470.0,
+   "start_d": 26.46,
+   "rcs0": 2640.5,
+   "rcs_end": 2243.2
+  },
+  {
+   "seed": 101,
+   "env": 32,
+   "outcome": "success",
+   "fuel": 200.09,
+   "time": 438.0,
+   "start_d": 15.95,
+   "rcs0": 2552.4,
+   "rcs_end": 2352.4
+  },
+  {
+   "seed": 101,
+   "env": 33,
+   "outcome": "success",
+   "fuel": 533.51,
+   "time": 477.0,
+   "start_d": 28.39,
+   "rcs0": 2207.4,
+   "rcs_end": 1673.9
+  },
+  {
+   "seed": 101,
+   "env": 34,
+   "outcome": "bad_contact",
+   "fuel": 193.07,
+   "time": 412.0,
+   "start_d": 16.32,
+   "rcs0": 2099.4,
+   "rcs_end": 1906.3
+  },
+  {
+   "seed": 101,
+   "env": 35,
+   "outcome": "success",
+   "fuel": 325.03,
+   "time": 470.0,
+   "start_d": 15.79,
+   "rcs0": 2837.9,
+   "rcs_end": 2512.9
+  },
+  {
+   "seed": 101,
+   "env": 36,
+   "outcome": "success",
+   "fuel": 418.92,
+   "time": 538.0,
+   "start_d": 29.63,
+   "rcs0": 2791.4,
+   "rcs_end": 2372.4
+  },
+  {
+   "seed": 101,
+   "env": 37,
+   "outcome": "success",
+   "fuel": 455.32,
+   "time": 471.0,
+   "start_d": 28.95,
+   "rcs0": 2929.5,
+   "rcs_end": 2474.2
+  },
+  {
+   "seed": 101,
+   "env": 38,
+   "outcome": "success",
+   "fuel": 308.94,
+   "time": 434.0,
+   "start_d": 21.1,
+   "rcs0": 2604.1,
+   "rcs_end": 2295.2
+  },
+  {
+   "seed": 101,
+   "env": 39,
+   "outcome": "success",
+   "fuel": 341.54,
+   "time": 460.0,
+   "start_d": 18.01,
+   "rcs0": 2857.4,
+   "rcs_end": 2515.8
+  },
+  {
+   "seed": 101,
+   "env": 40,
+   "outcome": "bad_contact",
+   "fuel": 395.57,
+   "time": 476.0,
+   "start_d": 23.38,
+   "rcs0": 1937.2,
+   "rcs_end": 1541.7
+  },
+  {
+   "seed": 101,
+   "env": 41,
+   "outcome": "bad_contact",
+   "fuel": 192.36,
+   "time": 394.0,
+   "start_d": 15.85,
+   "rcs0": 2190.8,
+   "rcs_end": 1998.5
+  },
+  {
+   "seed": 101,
+   "env": 42,
+   "outcome": "success",
+   "fuel": 330.61,
+   "time": 438.0,
+   "start_d": 17.2,
+   "rcs0": 2678.9,
+   "rcs_end": 2348.3
+  },
+  {
+   "seed": 101,
+   "env": 43,
+   "outcome": "bad_contact",
+   "fuel": 382.74,
+   "time": 490.0,
+   "start_d": 20.78,
+   "rcs0": 1948.9,
+   "rcs_end": 1566.2
+  },
+  {
+   "seed": 101,
+   "env": 44,
+   "outcome": "success",
+   "fuel": 357.83,
+   "time": 437.0,
+   "start_d": 18.7,
+   "rcs0": 2591.6,
+   "rcs_end": 2233.8
+  },
+  {
+   "seed": 101,
+   "env": 45,
+   "outcome": "bad_contact",
+   "fuel": 440.98,
+   "time": 525.0,
+   "start_d": 29.18,
+   "rcs0": 2067.2,
+   "rcs_end": 1626.2
+  },
+  {
+   "seed": 101,
+   "env": 46,
+   "outcome": "bad_contact",
+   "fuel": 335.43,
+   "time": 477.0,
+   "start_d": 24.03,
+   "rcs0": 2799.4,
+   "rcs_end": 2464.0
+  },
+  {
+   "seed": 101,
+   "env": 47,
+   "outcome": "success",
+   "fuel": 318.61,
+   "time": 400.0,
+   "start_d": 15.7,
+   "rcs0": 2618.5,
+   "rcs_end": 2299.9
+  },
+  {
+   "seed": 101,
+   "env": 48,
+   "outcome": "bad_contact",
+   "fuel": 413.63,
+   "time": 475.0,
+   "start_d": 29.94,
+   "rcs0": 2476.9,
+   "rcs_end": 2063.3
+  },
+  {
+   "seed": 101,
+   "env": 49,
+   "outcome": "bad_contact",
+   "fuel": 413.96,
+   "time": 491.0,
+   "start_d": 26.95,
+   "rcs0": 2827.2,
+   "rcs_end": 2413.2
+  },
+  {
+   "seed": 101,
+   "env": 50,
+   "outcome": "success",
+   "fuel": 387.15,
+   "time": 476.0,
+   "start_d": 25.34,
+   "rcs0": 2071.4,
+   "rcs_end": 1684.2
+  },
+  {
+   "seed": 101,
+   "env": 51,
+   "outcome": "success",
+   "fuel": 301.02,
+   "time": 492.0,
+   "start_d": 17.98,
+   "rcs0": 2889.4,
+   "rcs_end": 2588.4
+  },
+  {
+   "seed": 101,
+   "env": 52,
+   "outcome": "success",
+   "fuel": 417.34,
+   "time": 522.0,
+   "start_d": 27.35,
+   "rcs0": 2319.8,
+   "rcs_end": 1902.5
+  },
+  {
+   "seed": 101,
+   "env": 53,
+   "outcome": "bad_contact",
+   "fuel": 287.11,
+   "time": 430.0,
+   "start_d": 16.46,
+   "rcs0": 2710.8,
+   "rcs_end": 2423.7
+  },
+  {
+   "seed": 101,
+   "env": 54,
+   "outcome": "success",
+   "fuel": 342.75,
+   "time": 478.0,
+   "start_d": 22.07,
+   "rcs0": 1956.2,
+   "rcs_end": 1613.5
+  },
+  {
+   "seed": 101,
+   "env": 55,
+   "outcome": "bad_contact",
+   "fuel": 430.79,
+   "time": 494.0,
+   "start_d": 23.42,
+   "rcs0": 2555.8,
+   "rcs_end": 2125.0
+  },
+  {
+   "seed": 101,
+   "env": 56,
+   "outcome": "bad_contact",
+   "fuel": 229.25,
+   "time": 441.0,
+   "start_d": 17.33,
+   "rcs0": 2808.1,
+   "rcs_end": 2578.9
+  },
+  {
+   "seed": 101,
+   "env": 57,
+   "outcome": "success",
+   "fuel": 400.03,
+   "time": 479.0,
+   "start_d": 21.77,
+   "rcs0": 2839.6,
+   "rcs_end": 2439.5
+  },
+  {
+   "seed": 101,
+   "env": 58,
+   "outcome": "success",
+   "fuel": 347.5,
+   "time": 445.0,
+   "start_d": 18.42,
+   "rcs0": 2202.0,
+   "rcs_end": 1854.5
+  },
+  {
+   "seed": 101,
+   "env": 59,
+   "outcome": "bad_contact",
+   "fuel": 250.05,
+   "time": 449.0,
+   "start_d": 16.79,
+   "rcs0": 2350.3,
+   "rcs_end": 2100.3
+  },
+  {
+   "seed": 101,
+   "env": 60,
+   "outcome": "bad_contact",
+   "fuel": 208.65,
+   "time": 402.0,
+   "start_d": 15.3,
+   "rcs0": 2363.5,
+   "rcs_end": 2154.9
+  },
+  {
+   "seed": 101,
+   "env": 61,
+   "outcome": "success",
+   "fuel": 450.73,
+   "time": 506.0,
+   "start_d": 25.49,
+   "rcs0": 2885.0,
+   "rcs_end": 2434.2
+  },
+  {
+   "seed": 101,
+   "env": 62,
+   "outcome": "success",
+   "fuel": 233.31,
+   "time": 434.0,
+   "start_d": 15.76,
+   "rcs0": 2387.7,
+   "rcs_end": 2154.4
+  },
+  {
+   "seed": 101,
+   "env": 63,
+   "outcome": "success",
+   "fuel": 252.57,
+   "time": 430.0,
+   "start_d": 16.55,
+   "rcs0": 2360.1,
+   "rcs_end": 2107.5
+  },
+  {
+   "seed": 101,
+   "env": 64,
+   "outcome": "success",
+   "fuel": 473.55,
+   "time": 490.0,
+   "start_d": 21.71,
+   "rcs0": 2959.9,
+   "rcs_end": 2486.4
+  },
+  {
+   "seed": 101,
+   "env": 65,
+   "outcome": "success",
+   "fuel": 373.13,
+   "time": 450.0,
+   "start_d": 21.56,
+   "rcs0": 2229.6,
+   "rcs_end": 1856.5
+  },
+  {
+   "seed": 101,
+   "env": 66,
+   "outcome": "bad_contact",
+   "fuel": 353.15,
+   "time": 446.0,
+   "start_d": 20.31,
+   "rcs0": 2607.3,
+   "rcs_end": 2254.2
+  },
+  {
+   "seed": 101,
+   "env": 67,
+   "outcome": "success",
+   "fuel": 284.58,
+   "time": 412.0,
+   "start_d": 20.78,
+   "rcs0": 2868.7,
+   "rcs_end": 2584.1
+  },
+  {
+   "seed": 101,
+   "env": 68,
+   "outcome": "bad_contact",
+   "fuel": 503.72,
+   "time": 485.0,
+   "start_d": 28.99,
+   "rcs0": 2776.0,
+   "rcs_end": 2272.3
+  },
+  {
+   "seed": 101,
+   "env": 69,
+   "outcome": "success",
+   "fuel": 388.89,
+   "time": 460.0,
+   "start_d": 23.33,
+   "rcs0": 1922.9,
+   "rcs_end": 1534.0
+  },
+  {
+   "seed": 101,
+   "env": 70,
+   "outcome": "success",
+   "fuel": 386.91,
+   "time": 478.0,
+   "start_d": 29.07,
+   "rcs0": 2994.2,
+   "rcs_end": 2607.3
+  },
+  {
+   "seed": 101,
+   "env": 71,
+   "outcome": "success",
+   "fuel": 264.81,
+   "time": 393.0,
+   "start_d": 19.93,
+   "rcs0": 1820.2,
+   "rcs_end": 1555.4
+  },
+  {
+   "seed": 101,
+   "env": 72,
+   "outcome": "success",
+   "fuel": 273.37,
+   "time": 421.0,
+   "start_d": 22.64,
+   "rcs0": 2395.5,
+   "rcs_end": 2122.1
+  },
+  {
+   "seed": 101,
+   "env": 73,
+   "outcome": "bad_contact",
+   "fuel": 275.77,
+   "time": 437.0,
+   "start_d": 18.51,
+   "rcs0": 2712.8,
+   "rcs_end": 2437.0
+  },
+  {
+   "seed": 101,
+   "env": 74,
+   "outcome": "success",
+   "fuel": 325.82,
+   "time": 499.0,
+   "start_d": 26.44,
+   "rcs0": 1969.2,
+   "rcs_end": 1643.4
+  },
+  {
+   "seed": 101,
+   "env": 75,
+   "outcome": "bad_contact",
+   "fuel": 507.71,
+   "time": 476.0,
+   "start_d": 21.11,
+   "rcs0": 2100.2,
+   "rcs_end": 1592.5
+  },
+  {
+   "seed": 101,
+   "env": 76,
+   "outcome": "success",
+   "fuel": 263.98,
+   "time": 461.0,
+   "start_d": 21.59,
+   "rcs0": 2949.4,
+   "rcs_end": 2685.4
+  },
+  {
+   "seed": 101,
+   "env": 77,
+   "outcome": "bad_contact",
+   "fuel": 231.26,
+   "time": 449.0,
+   "start_d": 17.33,
+   "rcs0": 2330.8,
+   "rcs_end": 2099.5
+  },
+  {
+   "seed": 101,
+   "env": 78,
+   "outcome": "success",
+   "fuel": 245.16,
+   "time": 439.0,
+   "start_d": 19.08,
+   "rcs0": 2589.2,
+   "rcs_end": 2344.1
+  },
+  {
+   "seed": 101,
+   "env": 79,
+   "outcome": "success",
+   "fuel": 303.82,
+   "time": 464.0,
+   "start_d": 20.43,
+   "rcs0": 2692.2,
+   "rcs_end": 2388.3
+  },
+  {
+   "seed": 101,
+   "env": 80,
+   "outcome": "success",
+   "fuel": 289.09,
+   "time": 430.0,
+   "start_d": 22.03,
+   "rcs0": 2358.1,
+   "rcs_end": 2069.0
+  },
+  {
+   "seed": 101,
+   "env": 81,
+   "outcome": "bad_contact",
+   "fuel": 247.67,
+   "time": 439.0,
+   "start_d": 17.53,
+   "rcs0": 2975.0,
+   "rcs_end": 2727.3
+  },
+  {
+   "seed": 101,
+   "env": 82,
+   "outcome": "success",
+   "fuel": 336.73,
+   "time": 490.0,
+   "start_d": 19.37,
+   "rcs0": 2698.3,
+   "rcs_end": 2361.5
+  },
+  {
+   "seed": 101,
+   "env": 83,
+   "outcome": "success",
+   "fuel": 327.97,
+   "time": 454.0,
+   "start_d": 23.5,
+   "rcs0": 2729.6,
+   "rcs_end": 2401.6
+  },
+  {
+   "seed": 101,
+   "env": 84,
+   "outcome": "success",
+   "fuel": 369.32,
+   "time": 496.0,
+   "start_d": 20.21,
+   "rcs0": 2434.4,
+   "rcs_end": 2065.1
+  },
+  {
+   "seed": 101,
+   "env": 85,
+   "outcome": "bad_contact",
+   "fuel": 322.68,
+   "time": 449.0,
+   "start_d": 18.77,
+   "rcs0": 1975.9,
+   "rcs_end": 1653.2
+  },
+  {
+   "seed": 101,
+   "env": 86,
+   "outcome": "success",
+   "fuel": 443.69,
+   "time": 501.0,
+   "start_d": 29.36,
+   "rcs0": 2695.6,
+   "rcs_end": 2251.9
+  },
+  {
+   "seed": 101,
+   "env": 87,
+   "outcome": "success",
+   "fuel": 320.69,
+   "time": 448.0,
+   "start_d": 19.5,
+   "rcs0": 1981.5,
+   "rcs_end": 1660.9
+  },
+  {
+   "seed": 101,
+   "env": 88,
+   "outcome": "success",
+   "fuel": 250.16,
+   "time": 451.0,
+   "start_d": 17.34,
+   "rcs0": 2796.7,
+   "rcs_end": 2546.5
+  },
+  {
+   "seed": 101,
+   "env": 89,
+   "outcome": "bad_contact",
+   "fuel": 404.24,
+   "time": 489.0,
+   "start_d": 24.64,
+   "rcs0": 2785.0,
+   "rcs_end": 2380.7
+  },
+  {
+   "seed": 101,
+   "env": 90,
+   "outcome": "bad_contact",
+   "fuel": 284.4,
+   "time": 457.0,
+   "start_d": 19.74,
+   "rcs0": 1916.1,
+   "rcs_end": 1631.7
+  },
+  {
+   "seed": 101,
+   "env": 91,
+   "outcome": "success",
+   "fuel": 358.29,
+   "time": 450.0,
+   "start_d": 24.1,
+   "rcs0": 2220.9,
+   "rcs_end": 1862.6
+  },
+  {
+   "seed": 101,
+   "env": 92,
+   "outcome": "success",
+   "fuel": 435.13,
+   "time": 480.0,
+   "start_d": 21.43,
+   "rcs0": 2201.5,
+   "rcs_end": 1766.4
+  },
+  {
+   "seed": 101,
+   "env": 93,
+   "outcome": "success",
+   "fuel": 294.11,
+   "time": 429.0,
+   "start_d": 15.97,
+   "rcs0": 2186.5,
+   "rcs_end": 1892.4
+  },
+  {
+   "seed": 101,
+   "env": 94,
+   "outcome": "bad_contact",
+   "fuel": 268.73,
+   "time": 471.0,
+   "start_d": 20.84,
+   "rcs0": 2522.3,
+   "rcs_end": 2253.5
+  },
+  {
+   "seed": 101,
+   "env": 95,
+   "outcome": "success",
+   "fuel": 330.3,
+   "time": 466.0,
+   "start_d": 26.06,
+   "rcs0": 2975.5,
+   "rcs_end": 2645.2
+  },
+  {
+   "seed": 101,
+   "env": 96,
+   "outcome": "success",
+   "fuel": 325.97,
+   "time": 509.0,
+   "start_d": 26.87,
+   "rcs0": 1936.3,
+   "rcs_end": 1610.3
+  },
+  {
+   "seed": 101,
+   "env": 97,
+   "outcome": "success",
+   "fuel": 343.03,
+   "time": 466.0,
+   "start_d": 20.43,
+   "rcs0": 2820.2,
+   "rcs_end": 2477.2
+  },
+  {
+   "seed": 101,
+   "env": 98,
+   "outcome": "success",
+   "fuel": 391.09,
+   "time": 526.0,
+   "start_d": 24.14,
+   "rcs0": 1844.0,
+   "rcs_end": 1452.9
+  },
+  {
+   "seed": 101,
+   "env": 99,
+   "outcome": "success",
+   "fuel": 442.18,
+   "time": 472.0,
+   "start_d": 22.17,
+   "rcs0": 2971.5,
+   "rcs_end": 2529.3
+  },
+  {
+   "seed": 101,
+   "env": 100,
+   "outcome": "success",
+   "fuel": 260.67,
+   "time": 444.0,
+   "start_d": 17.35,
+   "rcs0": 2509.0,
+   "rcs_end": 2248.4
+  },
+  {
+   "seed": 101,
+   "env": 101,
+   "outcome": "success",
+   "fuel": 475.38,
+   "time": 511.0,
+   "start_d": 28.04,
+   "rcs0": 2344.3,
+   "rcs_end": 1868.9
+  },
+  {
+   "seed": 101,
+   "env": 102,
+   "outcome": "bad_contact",
+   "fuel": 373.41,
+   "time": 487.0,
+   "start_d": 29.02,
+   "rcs0": 2097.2,
+   "rcs_end": 1723.8
+  },
+  {
+   "seed": 101,
+   "env": 103,
+   "outcome": "bad_contact",
+   "fuel": 271.06,
+   "time": 424.0,
+   "start_d": 20.19,
+   "rcs0": 2148.7,
+   "rcs_end": 1877.7
+  },
+  {
+   "seed": 101,
+   "env": 104,
+   "outcome": "bad_contact",
+   "fuel": 448.94,
+   "time": 489.0,
+   "start_d": 22.85,
+   "rcs0": 2946.2,
+   "rcs_end": 2497.3
+  },
+  {
+   "seed": 101,
+   "env": 105,
+   "outcome": "bad_contact",
+   "fuel": 318.33,
+   "time": 438.0,
+   "start_d": 23.07,
+   "rcs0": 2178.4,
+   "rcs_end": 1860.1
+  },
+  {
+   "seed": 101,
+   "env": 106,
+   "outcome": "bad_contact",
+   "fuel": 332.03,
+   "time": 488.0,
+   "start_d": 21.56,
+   "rcs0": 1880.7,
+   "rcs_end": 1548.6
+  },
+  {
+   "seed": 101,
+   "env": 107,
+   "outcome": "bad_contact",
+   "fuel": 442.74,
+   "time": 476.0,
+   "start_d": 20.43,
+   "rcs0": 2115.8,
+   "rcs_end": 1673.1
+  },
+  {
+   "seed": 101,
+   "env": 108,
+   "outcome": "bad_contact",
+   "fuel": 337.16,
+   "time": 473.0,
+   "start_d": 15.29,
+   "rcs0": 2925.2,
+   "rcs_end": 2588.0
+  },
+  {
+   "seed": 101,
+   "env": 109,
+   "outcome": "success",
+   "fuel": 399.32,
+   "time": 489.0,
+   "start_d": 21.78,
+   "rcs0": 2572.1,
+   "rcs_end": 2172.7
+  },
+  {
+   "seed": 101,
+   "env": 110,
+   "outcome": "success",
+   "fuel": 430.14,
+   "time": 525.0,
+   "start_d": 28.15,
+   "rcs0": 1949.5,
+   "rcs_end": 1519.4
+  },
+  {
+   "seed": 101,
+   "env": 111,
+   "outcome": "success",
+   "fuel": 287.11,
+   "time": 409.0,
+   "start_d": 17.9,
+   "rcs0": 2345.1,
+   "rcs_end": 2058.0
+  },
+  {
+   "seed": 101,
+   "env": 112,
+   "outcome": "success",
+   "fuel": 324.12,
+   "time": 430.0,
+   "start_d": 18.88,
+   "rcs0": 2920.6,
+   "rcs_end": 2596.5
+  },
+  {
+   "seed": 101,
+   "env": 113,
+   "outcome": "success",
+   "fuel": 262.14,
+   "time": 411.0,
+   "start_d": 23.52,
+   "rcs0": 2238.2,
+   "rcs_end": 1976.1
+  },
+  {
+   "seed": 101,
+   "env": 114,
+   "outcome": "success",
+   "fuel": 280.51,
+   "time": 441.0,
+   "start_d": 27.04,
+   "rcs0": 2572.7,
+   "rcs_end": 2292.2
+  },
+  {
+   "seed": 101,
+   "env": 115,
+   "outcome": "success",
+   "fuel": 343.4,
+   "time": 495.0,
+   "start_d": 22.15,
+   "rcs0": 2491.0,
+   "rcs_end": 2147.6
+  },
+  {
+   "seed": 101,
+   "env": 116,
+   "outcome": "success",
+   "fuel": 467.85,
+   "time": 510.0,
+   "start_d": 22.47,
+   "rcs0": 1898.2,
+   "rcs_end": 1430.4
+  },
+  {
+   "seed": 101,
+   "env": 117,
+   "outcome": "success",
+   "fuel": 524.92,
+   "time": 479.0,
+   "start_d": 25.82,
+   "rcs0": 2520.1,
+   "rcs_end": 1995.2
+  },
+  {
+   "seed": 101,
+   "env": 118,
+   "outcome": "success",
+   "fuel": 488.2,
+   "time": 513.0,
+   "start_d": 27.27,
+   "rcs0": 2352.0,
+   "rcs_end": 1863.8
+  },
+  {
+   "seed": 101,
+   "env": 119,
+   "outcome": "success",
+   "fuel": 354.99,
+   "time": 490.0,
+   "start_d": 24.43,
+   "rcs0": 2863.8,
+   "rcs_end": 2508.8
+  },
+  {
+   "seed": 101,
+   "env": 120,
+   "outcome": "success",
+   "fuel": 415.4,
+   "time": 512.0,
+   "start_d": 26.98,
+   "rcs0": 2196.4,
+   "rcs_end": 1781.0
+  },
+  {
+   "seed": 101,
+   "env": 121,
+   "outcome": "bad_contact",
+   "fuel": 392.29,
+   "time": 476.0,
+   "start_d": 20.77,
+   "rcs0": 2638.2,
+   "rcs_end": 2245.9
+  },
+  {
+   "seed": 101,
+   "env": 122,
+   "outcome": "success",
+   "fuel": 388.05,
+   "time": 518.0,
+   "start_d": 25.82,
+   "rcs0": 2381.6,
+   "rcs_end": 1993.5
+  },
+  {
+   "seed": 101,
+   "env": 123,
+   "outcome": "bad_contact",
+   "fuel": 198.51,
+   "time": 422.0,
+   "start_d": 15.18,
+   "rcs0": 2087.7,
+   "rcs_end": 1889.2
+  },
+  {
+   "seed": 101,
+   "env": 124,
+   "outcome": "bad_contact",
+   "fuel": 289.2,
+   "time": 444.0,
+   "start_d": 17.68,
+   "rcs0": 2257.6,
+   "rcs_end": 1968.4
+  },
+  {
+   "seed": 101,
+   "env": 125,
+   "outcome": "success",
+   "fuel": 259.16,
+   "time": 442.0,
+   "start_d": 17.3,
+   "rcs0": 2505.0,
+   "rcs_end": 2245.8
+  },
+  {
+   "seed": 101,
+   "env": 126,
+   "outcome": "bad_contact",
+   "fuel": 294.26,
+   "time": 415.0,
+   "start_d": 17.38,
+   "rcs0": 2776.7,
+   "rcs_end": 2482.4
+  },
+  {
+   "seed": 101,
+   "env": 127,
+   "outcome": "success",
+   "fuel": 331.74,
+   "time": 471.0,
+   "start_d": 27.82,
+   "rcs0": 2915.0,
+   "rcs_end": 2583.2
+  },
+  {
+   "seed": 102,
+   "env": 0,
+   "outcome": "success",
+   "fuel": 416.1,
+   "time": 506.0,
+   "start_d": 28.41,
+   "rcs0": 2108.8,
+   "rcs_end": 1692.7
+  },
+  {
+   "seed": 102,
+   "env": 1,
+   "outcome": "bad_contact",
+   "fuel": 331.28,
+   "time": 468.0,
+   "start_d": 24.22,
+   "rcs0": 2493.1,
+   "rcs_end": 2161.8
+  },
+  {
+   "seed": 102,
+   "env": 2,
+   "outcome": "bad_contact",
+   "fuel": 339.22,
+   "time": 475.0,
+   "start_d": 19.01,
+   "rcs0": 1967.5,
+   "rcs_end": 1628.3
+  },
+  {
+   "seed": 102,
+   "env": 3,
+   "outcome": "bad_contact",
+   "fuel": 350.96,
+   "time": 481.0,
+   "start_d": 27.56,
+   "rcs0": 1897.0,
+   "rcs_end": 1546.1
+  },
+  {
+   "seed": 102,
+   "env": 4,
+   "outcome": "bad_contact",
+   "fuel": 373.35,
+   "time": 454.0,
+   "start_d": 23.12,
+   "rcs0": 2104.0,
+   "rcs_end": 1730.6
+  },
+  {
+   "seed": 102,
+   "env": 5,
+   "outcome": "success",
+   "fuel": 393.06,
+   "time": 455.0,
+   "start_d": 18.38,
+   "rcs0": 1817.2,
+   "rcs_end": 1424.1
+  },
+  {
+   "seed": 102,
+   "env": 6,
+   "outcome": "bad_contact",
+   "fuel": 349.33,
+   "time": 479.0,
+   "start_d": 20.24,
+   "rcs0": 2509.3,
+   "rcs_end": 2160.0
+  },
+  {
+   "seed": 102,
+   "env": 7,
+   "outcome": "bad_contact",
+   "fuel": 460.57,
+   "time": 496.0,
+   "start_d": 25.52,
+   "rcs0": 2928.1,
+   "rcs_end": 2467.5
+  },
+  {
+   "seed": 102,
+   "env": 8,
+   "outcome": "success",
+   "fuel": 496.54,
+   "time": 491.0,
+   "start_d": 24.28,
+   "rcs0": 2000.5,
+   "rcs_end": 1504.0
+  },
+  {
+   "seed": 102,
+   "env": 9,
+   "outcome": "bad_contact",
+   "fuel": 371.4,
+   "time": 457.0,
+   "start_d": 21.87,
+   "rcs0": 2105.6,
+   "rcs_end": 1734.2
+  },
+  {
+   "seed": 102,
+   "env": 10,
+   "outcome": "success",
+   "fuel": 440.72,
+   "time": 470.0,
+   "start_d": 22.33,
+   "rcs0": 2309.0,
+   "rcs_end": 1868.2
+  },
+  {
+   "seed": 102,
+   "env": 11,
+   "outcome": "bad_contact",
+   "fuel": 355.19,
+   "time": 474.0,
+   "start_d": 24.21,
+   "rcs0": 2977.0,
+   "rcs_end": 2621.8
+  },
+  {
+   "seed": 102,
+   "env": 12,
+   "outcome": "bad_contact",
+   "fuel": 496.83,
+   "time": 481.0,
+   "start_d": 23.62,
+   "rcs0": 2010.0,
+   "rcs_end": 1513.2
+  },
+  {
+   "seed": 102,
+   "env": 13,
+   "outcome": "bad_contact",
+   "fuel": 299.06,
+   "time": 424.0,
+   "start_d": 19.71,
+   "rcs0": 2617.0,
+   "rcs_end": 2317.9
+  },
+  {
+   "seed": 102,
+   "env": 14,
+   "outcome": "bad_contact",
+   "fuel": 262.79,
+   "time": 438.0,
+   "start_d": 16.41,
+   "rcs0": 2260.0,
+   "rcs_end": 1997.3
+  },
+  {
+   "seed": 102,
+   "env": 15,
+   "outcome": "success",
+   "fuel": 302.16,
+   "time": 478.0,
+   "start_d": 20.17,
+   "rcs0": 2939.2,
+   "rcs_end": 2637.0
+  },
+  {
+   "seed": 102,
+   "env": 16,
+   "outcome": "success",
+   "fuel": 254.96,
+   "time": 468.0,
+   "start_d": 15.29,
+   "rcs0": 2973.2,
+   "rcs_end": 2718.2
+  },
+  {
+   "seed": 102,
+   "env": 17,
+   "outcome": "success",
+   "fuel": 490.51,
+   "time": 519.0,
+   "start_d": 29.19,
+   "rcs0": 2498.5,
+   "rcs_end": 2008.0
+  },
+  {
+   "seed": 102,
+   "env": 18,
+   "outcome": "success",
+   "fuel": 344.09,
+   "time": 479.0,
+   "start_d": 28.35,
+   "rcs0": 1919.3,
+   "rcs_end": 1575.2
+  },
+  {
+   "seed": 102,
+   "env": 19,
+   "outcome": "success",
+   "fuel": 190.54,
+   "time": 401.0,
+   "start_d": 15.05,
+   "rcs0": 2968.7,
+   "rcs_end": 2778.2
+  },
+  {
+   "seed": 102,
+   "env": 20,
+   "outcome": "success",
+   "fuel": 216.82,
+   "time": 405.0,
+   "start_d": 19.4,
+   "rcs0": 2230.7,
+   "rcs_end": 2013.9
+  },
+  {
+   "seed": 102,
+   "env": 21,
+   "outcome": "success",
+   "fuel": 384.03,
+   "time": 448.0,
+   "start_d": 23.35,
+   "rcs0": 2428.8,
+   "rcs_end": 2044.8
+  },
+  {
+   "seed": 102,
+   "env": 22,
+   "outcome": "success",
+   "fuel": 212.1,
+   "time": 424.0,
+   "start_d": 18.54,
+   "rcs0": 2396.6,
+   "rcs_end": 2184.5
+  },
+  {
+   "seed": 102,
+   "env": 23,
+   "outcome": "success",
+   "fuel": 290.42,
+   "time": 509.0,
+   "start_d": 23.9,
+   "rcs0": 2361.9,
+   "rcs_end": 2071.5
+  },
+  {
+   "seed": 102,
+   "env": 24,
+   "outcome": "success",
+   "fuel": 412.85,
+   "time": 472.0,
+   "start_d": 19.93,
+   "rcs0": 2137.4,
+   "rcs_end": 1724.5
+  },
+  {
+   "seed": 102,
+   "env": 25,
+   "outcome": "success",
+   "fuel": 452.27,
+   "time": 498.0,
+   "start_d": 28.96,
+   "rcs0": 2613.7,
+   "rcs_end": 2161.4
+  },
+  {
+   "seed": 102,
+   "env": 26,
+   "outcome": "success",
+   "fuel": 489.5,
+   "time": 507.0,
+   "start_d": 27.92,
+   "rcs0": 1998.5,
+   "rcs_end": 1509.0
+  },
+  {
+   "seed": 102,
+   "env": 27,
+   "outcome": "success",
+   "fuel": 288.83,
+   "time": 441.0,
+   "start_d": 18.22,
+   "rcs0": 1892.8,
+   "rcs_end": 1604.0
+  },
+  {
+   "seed": 102,
+   "env": 28,
+   "outcome": "success",
+   "fuel": 206.51,
+   "time": 415.0,
+   "start_d": 15.03,
+   "rcs0": 1810.7,
+   "rcs_end": 1604.2
+  },
+  {
+   "seed": 102,
+   "env": 29,
+   "outcome": "success",
+   "fuel": 279.15,
+   "time": 438.0,
+   "start_d": 16.18,
+   "rcs0": 1844.9,
+   "rcs_end": 1565.8
+  },
+  {
+   "seed": 102,
+   "env": 30,
+   "outcome": "success",
+   "fuel": 214.6,
+   "time": 411.0,
+   "start_d": 16.04,
+   "rcs0": 2524.4,
+   "rcs_end": 2309.8
+  },
+  {
+   "seed": 102,
+   "env": 31,
+   "outcome": "success",
+   "fuel": 222.37,
+   "time": 445.0,
+   "start_d": 16.38,
+   "rcs0": 2734.3,
+   "rcs_end": 2511.9
+  },
+  {
+   "seed": 102,
+   "env": 32,
+   "outcome": "success",
+   "fuel": 261.73,
+   "time": 463.0,
+   "start_d": 19.9,
+   "rcs0": 2001.6,
+   "rcs_end": 1739.8
+  },
+  {
+   "seed": 102,
+   "env": 33,
+   "outcome": "success",
+   "fuel": 402.89,
+   "time": 473.0,
+   "start_d": 19.68,
+   "rcs0": 1856.9,
+   "rcs_end": 1454.0
+  },
+  {
+   "seed": 102,
+   "env": 34,
+   "outcome": "success",
+   "fuel": 288.08,
+   "time": 451.0,
+   "start_d": 19.17,
+   "rcs0": 1891.0,
+   "rcs_end": 1603.0
+  },
+  {
+   "seed": 102,
+   "env": 35,
+   "outcome": "success",
+   "fuel": 481.37,
+   "time": 519.0,
+   "start_d": 26.07,
+   "rcs0": 2658.1,
+   "rcs_end": 2176.8
+  },
+  {
+   "seed": 102,
+   "env": 36,
+   "outcome": "bad_contact",
+   "fuel": 279.92,
+   "time": 428.0,
+   "start_d": 20.38,
+   "rcs0": 2738.2,
+   "rcs_end": 2458.3
+  },
+  {
+   "seed": 102,
+   "env": 37,
+   "outcome": "success",
+   "fuel": 446.32,
+   "time": 496.0,
+   "start_d": 27.7,
+   "rcs0": 1819.9,
+   "rcs_end": 1373.6
+  },
+  {
+   "seed": 102,
+   "env": 38,
+   "outcome": "success",
+   "fuel": 383.07,
+   "time": 455.0,
+   "start_d": 24.41,
+   "rcs0": 1912.0,
+   "rcs_end": 1528.9
+  },
+  {
+   "seed": 102,
+   "env": 39,
+   "outcome": "success",
+   "fuel": 250.87,
+   "time": 424.0,
+   "start_d": 16.33,
+   "rcs0": 2583.8,
+   "rcs_end": 2333.0
+  },
+  {
+   "seed": 102,
+   "env": 40,
+   "outcome": "success",
+   "fuel": 416.23,
+   "time": 477.0,
+   "start_d": 21.77,
+   "rcs0": 2516.2,
+   "rcs_end": 2100.0
+  },
+  {
+   "seed": 102,
+   "env": 41,
+   "outcome": "success",
+   "fuel": 355.14,
+   "time": 505.0,
+   "start_d": 21.18,
+   "rcs0": 1990.1,
+   "rcs_end": 1635.0
+  },
+  {
+   "seed": 102,
+   "env": 42,
+   "outcome": "success",
+   "fuel": 302.77,
+   "time": 418.0,
+   "start_d": 15.61,
+   "rcs0": 1896.5,
+   "rcs_end": 1593.7
+  },
+  {
+   "seed": 102,
+   "env": 43,
+   "outcome": "success",
+   "fuel": 362.53,
+   "time": 482.0,
+   "start_d": 23.24,
+   "rcs0": 2930.5,
+   "rcs_end": 2568.0
+  },
+  {
+   "seed": 102,
+   "env": 44,
+   "outcome": "success",
+   "fuel": 282.51,
+   "time": 425.0,
+   "start_d": 21.17,
+   "rcs0": 2594.3,
+   "rcs_end": 2311.8
+  },
+  {
+   "seed": 102,
+   "env": 45,
+   "outcome": "success",
+   "fuel": 248.26,
+   "time": 422.0,
+   "start_d": 17.86,
+   "rcs0": 2867.3,
+   "rcs_end": 2619.1
+  },
+  {
+   "seed": 102,
+   "env": 46,
+   "outcome": "success",
+   "fuel": 354.26,
+   "time": 467.0,
+   "start_d": 19.41,
+   "rcs0": 2329.7,
+   "rcs_end": 1975.4
+  },
+  {
+   "seed": 102,
+   "env": 47,
+   "outcome": "bad_contact",
+   "fuel": 368.78,
+   "time": 497.0,
+   "start_d": 29.84,
+   "rcs0": 2253.6,
+   "rcs_end": 1884.8
+  },
+  {
+   "seed": 102,
+   "env": 48,
+   "outcome": "success",
+   "fuel": 320.83,
+   "time": 494.0,
+   "start_d": 27.15,
+   "rcs0": 1995.2,
+   "rcs_end": 1674.4
+  },
+  {
+   "seed": 102,
+   "env": 49,
+   "outcome": "success",
+   "fuel": 256.87,
+   "time": 474.0,
+   "start_d": 17.24,
+   "rcs0": 1945.7,
+   "rcs_end": 1688.8
+  },
+  {
+   "seed": 102,
+   "env": 50,
+   "outcome": "bad_contact",
+   "fuel": 269.55,
+   "time": 477.0,
+   "start_d": 17.21,
+   "rcs0": 2485.1,
+   "rcs_end": 2215.6
+  },
+  {
+   "seed": 102,
+   "env": 51,
+   "outcome": "success",
+   "fuel": 269.99,
+   "time": 439.0,
+   "start_d": 20.24,
+   "rcs0": 1862.3,
+   "rcs_end": 1592.3
+  },
+  {
+   "seed": 102,
+   "env": 52,
+   "outcome": "bad_contact",
+   "fuel": 261.84,
+   "time": 469.0,
+   "start_d": 20.95,
+   "rcs0": 2369.8,
+   "rcs_end": 2107.9
+  },
+  {
+   "seed": 102,
+   "env": 53,
+   "outcome": "bad_contact",
+   "fuel": 279.69,
+   "time": 466.0,
+   "start_d": 18.0,
+   "rcs0": 2667.0,
+   "rcs_end": 2387.3
+  },
+  {
+   "seed": 102,
+   "env": 54,
+   "outcome": "success",
+   "fuel": 294.38,
+   "time": 493.0,
+   "start_d": 17.3,
+   "rcs0": 1941.5,
+   "rcs_end": 1647.1
+  },
+  {
+   "seed": 102,
+   "env": 55,
+   "outcome": "bad_contact",
+   "fuel": 367.32,
+   "time": 490.0,
+   "start_d": 27.85,
+   "rcs0": 1919.0,
+   "rcs_end": 1551.6
+  },
+  {
+   "seed": 102,
+   "env": 56,
+   "outcome": "bad_contact",
+   "fuel": 302.8,
+   "time": 513.0,
+   "start_d": 20.36,
+   "rcs0": 2343.9,
+   "rcs_end": 2041.1
+  },
+  {
+   "seed": 102,
+   "env": 57,
+   "outcome": "success",
+   "fuel": 354.19,
+   "time": 500.0,
+   "start_d": 19.91,
+   "rcs0": 2488.9,
+   "rcs_end": 2134.7
+  },
+  {
+   "seed": 102,
+   "env": 58,
+   "outcome": "success",
+   "fuel": 340.16,
+   "time": 441.0,
+   "start_d": 18.04,
+   "rcs0": 1800.3,
+   "rcs_end": 1460.1
+  },
+  {
+   "seed": 102,
+   "env": 59,
+   "outcome": "bad_contact",
+   "fuel": 325.68,
+   "time": 465.0,
+   "start_d": 23.15,
+   "rcs0": 2885.4,
+   "rcs_end": 2559.7
+  },
+  {
+   "seed": 102,
+   "env": 60,
+   "outcome": "success",
+   "fuel": 388.49,
+   "time": 449.0,
+   "start_d": 18.63,
+   "rcs0": 2267.9,
+   "rcs_end": 1879.4
+  },
+  {
+   "seed": 102,
+   "env": 61,
+   "outcome": "success",
+   "fuel": 291.13,
+   "time": 461.0,
+   "start_d": 19.69,
+   "rcs0": 2512.9,
+   "rcs_end": 2221.8
+  },
+  {
+   "seed": 102,
+   "env": 62,
+   "outcome": "success",
+   "fuel": 437.34,
+   "time": 500.0,
+   "start_d": 29.11,
+   "rcs0": 2964.6,
+   "rcs_end": 2527.3
+  },
+  {
+   "seed": 102,
+   "env": 63,
+   "outcome": "success",
+   "fuel": 311.61,
+   "time": 436.0,
+   "start_d": 17.24,
+   "rcs0": 2132.4,
+   "rcs_end": 1820.7
+  },
+  {
+   "seed": 102,
+   "env": 64,
+   "outcome": "success",
+   "fuel": 299.85,
+   "time": 486.0,
+   "start_d": 28.44,
+   "rcs0": 2610.7,
+   "rcs_end": 2310.8
+  },
+  {
+   "seed": 102,
+   "env": 65,
+   "outcome": "bad_contact",
+   "fuel": 324.49,
+   "time": 456.0,
+   "start_d": 26.52,
+   "rcs0": 2553.5,
+   "rcs_end": 2229.0
+  },
+  {
+   "seed": 102,
+   "env": 66,
+   "outcome": "success",
+   "fuel": 318.29,
+   "time": 439.0,
+   "start_d": 15.83,
+   "rcs0": 2096.7,
+   "rcs_end": 1778.4
+  },
+  {
+   "seed": 102,
+   "env": 67,
+   "outcome": "bad_contact",
+   "fuel": 322.12,
+   "time": 473.0,
+   "start_d": 21.78,
+   "rcs0": 2871.1,
+   "rcs_end": 2549.0
+  },
+  {
+   "seed": 102,
+   "env": 68,
+   "outcome": "success",
+   "fuel": 232.8,
+   "time": 389.0,
+   "start_d": 15.37,
+   "rcs0": 2751.2,
+   "rcs_end": 2518.4
+  },
+  {
+   "seed": 102,
+   "env": 69,
+   "outcome": "bad_contact",
+   "fuel": 547.26,
+   "time": 480.0,
+   "start_d": 27.92,
+   "rcs0": 2056.8,
+   "rcs_end": 1509.6
+  },
+  {
+   "seed": 102,
+   "env": 70,
+   "outcome": "success",
+   "fuel": 397.04,
+   "time": 479.0,
+   "start_d": 21.63,
+   "rcs0": 1866.6,
+   "rcs_end": 1469.6
+  },
+  {
+   "seed": 102,
+   "env": 71,
+   "outcome": "bad_contact",
+   "fuel": 259.85,
+   "time": 445.0,
+   "start_d": 16.43,
+   "rcs0": 1855.6,
+   "rcs_end": 1595.7
+  },
+  {
+   "seed": 102,
+   "env": 72,
+   "outcome": "bad_contact",
+   "fuel": 188.32,
+   "time": 445.0,
+   "start_d": 15.73,
+   "rcs0": 2453.7,
+   "rcs_end": 2265.4
+  },
+  {
+   "seed": 102,
+   "env": 73,
+   "outcome": "success",
+   "fuel": 351.02,
+   "time": 437.0,
+   "start_d": 22.35,
+   "rcs0": 1809.3,
+   "rcs_end": 1458.3
+  },
+  {
+   "seed": 102,
+   "env": 74,
+   "outcome": "success",
+   "fuel": 347.0,
+   "time": 455.0,
+   "start_d": 26.09,
+   "rcs0": 2076.1,
+   "rcs_end": 1729.1
+  },
+  {
+   "seed": 102,
+   "env": 75,
+   "outcome": "success",
+   "fuel": 438.25,
+   "time": 465.0,
+   "start_d": 29.95,
+   "rcs0": 2225.6,
+   "rcs_end": 1787.3
+  },
+  {
+   "seed": 102,
+   "env": 76,
+   "outcome": "success",
+   "fuel": 378.97,
+   "time": 454.0,
+   "start_d": 19.26,
+   "rcs0": 1891.1,
+   "rcs_end": 1512.2
+  },
+  {
+   "seed": 102,
+   "env": 77,
+   "outcome": "success",
+   "fuel": 271.15,
+   "time": 446.0,
+   "start_d": 16.83,
+   "rcs0": 2949.2,
+   "rcs_end": 2678.1
+  },
+  {
+   "seed": 102,
+   "env": 78,
+   "outcome": "bad_contact",
+   "fuel": 454.92,
+   "time": 523.0,
+   "start_d": 27.99,
+   "rcs0": 2816.1,
+   "rcs_end": 2361.2
+  },
+  {
+   "seed": 102,
+   "env": 79,
+   "outcome": "success",
+   "fuel": 372.15,
+   "time": 482.0,
+   "start_d": 23.18,
+   "rcs0": 1812.0,
+   "rcs_end": 1439.9
+  },
+  {
+   "seed": 102,
+   "env": 80,
+   "outcome": "bad_contact",
+   "fuel": 242.31,
+   "time": 455.0,
+   "start_d": 20.68,
+   "rcs0": 2021.5,
+   "rcs_end": 1779.2
+  },
+  {
+   "seed": 102,
+   "env": 81,
+   "outcome": "success",
+   "fuel": 272.15,
+   "time": 429.0,
+   "start_d": 15.25,
+   "rcs0": 2552.7,
+   "rcs_end": 2280.5
+  },
+  {
+   "seed": 102,
+   "env": 82,
+   "outcome": "bad_contact",
+   "fuel": 401.55,
+   "time": 455.0,
+   "start_d": 28.38,
+   "rcs0": 2171.0,
+   "rcs_end": 1769.5
+  },
+  {
+   "seed": 102,
+   "env": 83,
+   "outcome": "success",
+   "fuel": 232.68,
+   "time": 435.0,
+   "start_d": 15.43,
+   "rcs0": 1978.0,
+   "rcs_end": 1745.3
+  },
+  {
+   "seed": 102,
+   "env": 84,
+   "outcome": "success",
+   "fuel": 195.18,
+   "time": 427.0,
+   "start_d": 15.75,
+   "rcs0": 2699.2,
+   "rcs_end": 2504.0
+  },
+  {
+   "seed": 102,
+   "env": 85,
+   "outcome": "success",
+   "fuel": 439.09,
+   "time": 479.0,
+   "start_d": 27.23,
+   "rcs0": 1965.0,
+   "rcs_end": 1525.9
+  },
+  {
+   "seed": 102,
+   "env": 86,
+   "outcome": "bad_contact",
+   "fuel": 483.88,
+   "time": 507.0,
+   "start_d": 29.79,
+   "rcs0": 2521.1,
+   "rcs_end": 2037.2
+  },
+  {
+   "seed": 102,
+   "env": 87,
+   "outcome": "bad_contact",
+   "fuel": 520.72,
+   "time": 514.0,
+   "start_d": 29.44,
+   "rcs0": 2097.7,
+   "rcs_end": 1577.0
+  },
+  {
+   "seed": 102,
+   "env": 88,
+   "outcome": "bad_contact",
+   "fuel": 299.52,
+   "time": 449.0,
+   "start_d": 20.79,
+   "rcs0": 1916.5,
+   "rcs_end": 1617.0
+  },
+  {
+   "seed": 102,
+   "env": 89,
+   "outcome": "success",
+   "fuel": 318.78,
+   "time": 485.0,
+   "start_d": 20.43,
+   "rcs0": 2829.2,
+   "rcs_end": 2510.4
+  },
+  {
+   "seed": 102,
+   "env": 90,
+   "outcome": "success",
+   "fuel": 495.94,
+   "time": 510.0,
+   "start_d": 28.83,
+   "rcs0": 1878.4,
+   "rcs_end": 1382.4
+  },
+  {
+   "seed": 102,
+   "env": 91,
+   "outcome": "success",
+   "fuel": 189.25,
+   "time": 396.0,
+   "start_d": 16.01,
+   "rcs0": 2587.8,
+   "rcs_end": 2398.5
+  },
+  {
+   "seed": 102,
+   "env": 92,
+   "outcome": "bad_contact",
+   "fuel": 245.21,
+   "time": 434.0,
+   "start_d": 16.49,
+   "rcs0": 2308.7,
+   "rcs_end": 2063.5
+  },
+  {
+   "seed": 102,
+   "env": 93,
+   "outcome": "bad_contact",
+   "fuel": 275.11,
+   "time": 422.0,
+   "start_d": 18.11,
+   "rcs0": 2058.5,
+   "rcs_end": 1783.4
+  },
+  {
+   "seed": 102,
+   "env": 94,
+   "outcome": "success",
+   "fuel": 379.23,
+   "time": 495.0,
+   "start_d": 27.87,
+   "rcs0": 2836.4,
+   "rcs_end": 2457.2
+  },
+  {
+   "seed": 102,
+   "env": 95,
+   "outcome": "success",
+   "fuel": 248.32,
+   "time": 412.0,
+   "start_d": 16.32,
+   "rcs0": 2433.6,
+   "rcs_end": 2185.3
+  },
+  {
+   "seed": 102,
+   "env": 96,
+   "outcome": "success",
+   "fuel": 386.76,
+   "time": 480.0,
+   "start_d": 20.54,
+   "rcs0": 2693.3,
+   "rcs_end": 2306.5
+  },
+  {
+   "seed": 102,
+   "env": 97,
+   "outcome": "bad_contact",
+   "fuel": 265.19,
+   "time": 460.0,
+   "start_d": 18.62,
+   "rcs0": 2112.7,
+   "rcs_end": 1847.5
+  },
+  {
+   "seed": 102,
+   "env": 98,
+   "outcome": "success",
+   "fuel": 293.88,
+   "time": 471.0,
+   "start_d": 20.3,
+   "rcs0": 2321.7,
+   "rcs_end": 2027.8
+  },
+  {
+   "seed": 102,
+   "env": 99,
+   "outcome": "success",
+   "fuel": 296.67,
+   "time": 450.0,
+   "start_d": 20.66,
+   "rcs0": 2762.2,
+   "rcs_end": 2465.5
+  },
+  {
+   "seed": 102,
+   "env": 100,
+   "outcome": "success",
+   "fuel": 354.01,
+   "time": 496.0,
+   "start_d": 24.99,
+   "rcs0": 1985.0,
+   "rcs_end": 1630.9
+  },
+  {
+   "seed": 102,
+   "env": 101,
+   "outcome": "success",
+   "fuel": 415.39,
+   "time": 477.0,
+   "start_d": 28.01,
+   "rcs0": 2126.7,
+   "rcs_end": 1711.3
+  },
+  {
+   "seed": 102,
+   "env": 102,
+   "outcome": "success",
+   "fuel": 375.73,
+   "time": 472.0,
+   "start_d": 25.2,
+   "rcs0": 2976.2,
+   "rcs_end": 2600.5
+  },
+  {
+   "seed": 102,
+   "env": 103,
+   "outcome": "bad_contact",
+   "fuel": 430.04,
+   "time": 519.0,
+   "start_d": 27.08,
+   "rcs0": 2156.9,
+   "rcs_end": 1726.8
+  },
+  {
+   "seed": 102,
+   "env": 104,
+   "outcome": "success",
+   "fuel": 382.08,
+   "time": 441.0,
+   "start_d": 24.88,
+   "rcs0": 2066.2,
+   "rcs_end": 1684.1
+  },
+  {
+   "seed": 102,
+   "env": 105,
+   "outcome": "success",
+   "fuel": 406.34,
+   "time": 535.0,
+   "start_d": 28.0,
+   "rcs0": 2667.6,
+   "rcs_end": 2261.3
+  },
+  {
+   "seed": 102,
+   "env": 106,
+   "outcome": "success",
+   "fuel": 296.84,
+   "time": 420.0,
+   "start_d": 19.56,
+   "rcs0": 2012.4,
+   "rcs_end": 1715.6
+  },
+  {
+   "seed": 102,
+   "env": 107,
+   "outcome": "bad_contact",
+   "fuel": 394.24,
+   "time": 455.0,
+   "start_d": 17.17,
+   "rcs0": 2178.7,
+   "rcs_end": 1784.5
+  },
+  {
+   "seed": 102,
+   "env": 108,
+   "outcome": "success",
+   "fuel": 368.74,
+   "time": 454.0,
+   "start_d": 17.32,
+   "rcs0": 2690.5,
+   "rcs_end": 2321.7
+  },
+  {
+   "seed": 102,
+   "env": 109,
+   "outcome": "success",
+   "fuel": 339.52,
+   "time": 452.0,
+   "start_d": 16.53,
+   "rcs0": 2155.3,
+   "rcs_end": 1815.8
+  },
+  {
+   "seed": 102,
+   "env": 110,
+   "outcome": "success",
+   "fuel": 438.11,
+   "time": 487.0,
+   "start_d": 27.09,
+   "rcs0": 2651.4,
+   "rcs_end": 2213.3
+  },
+  {
+   "seed": 102,
+   "env": 111,
+   "outcome": "success",
+   "fuel": 230.99,
+   "time": 398.0,
+   "start_d": 16.92,
+   "rcs0": 2476.5,
+   "rcs_end": 2245.6
+  },
+  {
+   "seed": 102,
+   "env": 112,
+   "outcome": "success",
+   "fuel": 367.48,
+   "time": 463.0,
+   "start_d": 20.99,
+   "rcs0": 2784.4,
+   "rcs_end": 2417.0
+  },
+  {
+   "seed": 102,
+   "env": 113,
+   "outcome": "bad_contact",
+   "fuel": 324.36,
+   "time": 480.0,
+   "start_d": 22.57,
+   "rcs0": 2857.8,
+   "rcs_end": 2533.5
+  },
+  {
+   "seed": 102,
+   "env": 114,
+   "outcome": "success",
+   "fuel": 299.81,
+   "time": 484.0,
+   "start_d": 19.34,
+   "rcs0": 2902.7,
+   "rcs_end": 2602.9
+  },
+  {
+   "seed": 102,
+   "env": 115,
+   "outcome": "success",
+   "fuel": 344.48,
+   "time": 462.0,
+   "start_d": 17.19,
+   "rcs0": 2623.4,
+   "rcs_end": 2278.9
+  },
+  {
+   "seed": 102,
+   "env": 116,
+   "outcome": "success",
+   "fuel": 530.08,
+   "time": 481.0,
+   "start_d": 28.77,
+   "rcs0": 2713.2,
+   "rcs_end": 2183.2
+  },
+  {
+   "seed": 102,
+   "env": 117,
+   "outcome": "bad_contact",
+   "fuel": 261.21,
+   "time": 421.0,
+   "start_d": 18.73,
+   "rcs0": 2054.2,
+   "rcs_end": 1793.0
+  },
+  {
+   "seed": 102,
+   "env": 118,
+   "outcome": "bad_contact",
+   "fuel": 463.21,
+   "time": 503.0,
+   "start_d": 27.61,
+   "rcs0": 2382.6,
+   "rcs_end": 1919.4
+  },
+  {
+   "seed": 102,
+   "env": 119,
+   "outcome": "bad_contact",
+   "fuel": 357.04,
+   "time": 520.0,
+   "start_d": 27.05,
+   "rcs0": 2733.5,
+   "rcs_end": 2376.4
+  },
+  {
+   "seed": 102,
+   "env": 120,
+   "outcome": "success",
+   "fuel": 299.7,
+   "time": 447.0,
+   "start_d": 20.06,
+   "rcs0": 2562.8,
+   "rcs_end": 2263.1
+  },
+  {
+   "seed": 102,
+   "env": 121,
+   "outcome": "bad_contact",
+   "fuel": 332.53,
+   "time": 492.0,
+   "start_d": 20.47,
+   "rcs0": 2602.0,
+   "rcs_end": 2269.4
+  },
+  {
+   "seed": 102,
+   "env": 122,
+   "outcome": "success",
+   "fuel": 351.02,
+   "time": 490.0,
+   "start_d": 28.15,
+   "rcs0": 2633.6,
+   "rcs_end": 2282.6
+  },
+  {
+   "seed": 102,
+   "env": 123,
+   "outcome": "success",
+   "fuel": 398.16,
+   "time": 468.0,
+   "start_d": 25.12,
+   "rcs0": 2890.7,
+   "rcs_end": 2492.5
+  },
+  {
+   "seed": 102,
+   "env": 124,
+   "outcome": "bad_contact",
+   "fuel": 434.86,
+   "time": 447.0,
+   "start_d": 20.65,
+   "rcs0": 2544.3,
+   "rcs_end": 2109.4
+  },
+  {
+   "seed": 102,
+   "env": 125,
+   "outcome": "bad_contact",
+   "fuel": 452.07,
+   "time": 462.0,
+   "start_d": 22.09,
+   "rcs0": 2391.4,
+   "rcs_end": 1939.3
+  },
+  {
+   "seed": 102,
+   "env": 126,
+   "outcome": "success",
+   "fuel": 302.03,
+   "time": 441.0,
+   "start_d": 15.03,
+   "rcs0": 1834.5,
+   "rcs_end": 1532.4
+  },
+  {
+   "seed": 102,
+   "env": 127,
+   "outcome": "bad_contact",
+   "fuel": 340.47,
+   "time": 457.0,
+   "start_d": 23.05,
+   "rcs0": 2514.5,
+   "rcs_end": 2174.1
+  },
+  {
+   "seed": 103,
+   "env": 0,
+   "outcome": "bad_contact",
+   "fuel": 361.28,
+   "time": 439.0,
+   "start_d": 21.74,
+   "rcs0": 2602.7,
+   "rcs_end": 2241.4
+  },
+  {
+   "seed": 103,
+   "env": 1,
+   "outcome": "success",
+   "fuel": 337.81,
+   "time": 433.0,
+   "start_d": 19.8,
+   "rcs0": 2155.6,
+   "rcs_end": 1817.8
+  },
+  {
+   "seed": 103,
+   "env": 2,
+   "outcome": "success",
+   "fuel": 339.71,
+   "time": 462.0,
+   "start_d": 27.71,
+   "rcs0": 2963.5,
+   "rcs_end": 2623.8
+  },
+  {
+   "seed": 103,
+   "env": 3,
+   "outcome": "success",
+   "fuel": 517.31,
+   "time": 492.0,
+   "start_d": 28.99,
+   "rcs0": 2414.1,
+   "rcs_end": 1896.8
+  },
+  {
+   "seed": 103,
+   "env": 4,
+   "outcome": "success",
+   "fuel": 330.15,
+   "time": 509.0,
+   "start_d": 21.46,
+   "rcs0": 2404.7,
+   "rcs_end": 2074.5
+  },
+  {
+   "seed": 103,
+   "env": 5,
+   "outcome": "bad_contact",
+   "fuel": 312.55,
+   "time": 458.0,
+   "start_d": 20.8,
+   "rcs0": 2320.2,
+   "rcs_end": 2007.7
+  },
+  {
+   "seed": 103,
+   "env": 6,
+   "outcome": "success",
+   "fuel": 453.81,
+   "time": 480.0,
+   "start_d": 24.69,
+   "rcs0": 2453.2,
+   "rcs_end": 1999.3
+  },
+  {
+   "seed": 103,
+   "env": 7,
+   "outcome": "success",
+   "fuel": 391.48,
+   "time": 493.0,
+   "start_d": 25.79,
+   "rcs0": 2332.8,
+   "rcs_end": 1941.4
+  },
+  {
+   "seed": 103,
+   "env": 8,
+   "outcome": "bad_contact",
+   "fuel": 287.96,
+   "time": 467.0,
+   "start_d": 21.47,
+   "rcs0": 1923.5,
+   "rcs_end": 1635.5
+  },
+  {
+   "seed": 103,
+   "env": 9,
+   "outcome": "success",
+   "fuel": 248.97,
+   "time": 434.0,
+   "start_d": 18.83,
+   "rcs0": 2323.8,
+   "rcs_end": 2074.8
+  },
+  {
+   "seed": 103,
+   "env": 10,
+   "outcome": "success",
+   "fuel": 295.13,
+   "time": 483.0,
+   "start_d": 17.38,
+   "rcs0": 2440.1,
+   "rcs_end": 2144.9
+  },
+  {
+   "seed": 103,
+   "env": 11,
+   "outcome": "success",
+   "fuel": 487.67,
+   "time": 497.0,
+   "start_d": 20.13,
+   "rcs0": 2049.7,
+   "rcs_end": 1562.0
+  },
+  {
+   "seed": 103,
+   "env": 12,
+   "outcome": "success",
+   "fuel": 253.8,
+   "time": 440.0,
+   "start_d": 16.24,
+   "rcs0": 2752.4,
+   "rcs_end": 2498.6
+  },
+  {
+   "seed": 103,
+   "env": 13,
+   "outcome": "success",
+   "fuel": 342.0,
+   "time": 456.0,
+   "start_d": 23.3,
+   "rcs0": 2800.7,
+   "rcs_end": 2458.7
+  },
+  {
+   "seed": 103,
+   "env": 14,
+   "outcome": "success",
+   "fuel": 251.55,
+   "time": 405.0,
+   "start_d": 16.61,
+   "rcs0": 1937.2,
+   "rcs_end": 1685.7
+  },
+  {
+   "seed": 103,
+   "env": 15,
+   "outcome": "success",
+   "fuel": 296.93,
+   "time": 465.0,
+   "start_d": 15.89,
+   "rcs0": 2393.7,
+   "rcs_end": 2096.8
+  },
+  {
+   "seed": 103,
+   "env": 16,
+   "outcome": "bad_contact",
+   "fuel": 307.88,
+   "time": 451.0,
+   "start_d": 24.57,
+   "rcs0": 2584.9,
+   "rcs_end": 2277.0
+  },
+  {
+   "seed": 103,
+   "env": 17,
+   "outcome": "success",
+   "fuel": 258.68,
+   "time": 429.0,
+   "start_d": 17.53,
+   "rcs0": 1906.3,
+   "rcs_end": 1647.6
+  },
+  {
+   "seed": 103,
+   "env": 18,
+   "outcome": "success",
+   "fuel": 253.9,
+   "time": 433.0,
+   "start_d": 17.35,
+   "rcs0": 2194.5,
+   "rcs_end": 1940.6
+  },
+  {
+   "seed": 103,
+   "env": 19,
+   "outcome": "success",
+   "fuel": 343.28,
+   "time": 422.0,
+   "start_d": 21.3,
+   "rcs0": 1823.5,
+   "rcs_end": 1480.2
+  },
+  {
+   "seed": 103,
+   "env": 20,
+   "outcome": "success",
+   "fuel": 348.06,
+   "time": 490.0,
+   "start_d": 19.88,
+   "rcs0": 2815.4,
+   "rcs_end": 2467.4
+  },
+  {
+   "seed": 103,
+   "env": 21,
+   "outcome": "success",
+   "fuel": 334.82,
+   "time": 490.0,
+   "start_d": 25.57,
+   "rcs0": 2197.3,
+   "rcs_end": 1862.4
+  },
+  {
+   "seed": 103,
+   "env": 22,
+   "outcome": "bad_contact",
+   "fuel": 331.08,
+   "time": 452.0,
+   "start_d": 20.34,
+   "rcs0": 1942.1,
+   "rcs_end": 1611.1
+  },
+  {
+   "seed": 103,
+   "env": 23,
+   "outcome": "success",
+   "fuel": 187.42,
+   "time": 420.0,
+   "start_d": 15.17,
+   "rcs0": 2931.0,
+   "rcs_end": 2743.6
+  },
+  {
+   "seed": 103,
+   "env": 24,
+   "outcome": "success",
+   "fuel": 257.41,
+   "time": 430.0,
+   "start_d": 17.94,
+   "rcs0": 2716.2,
+   "rcs_end": 2458.8
+  },
+  {
+   "seed": 103,
+   "env": 25,
+   "outcome": "success",
+   "fuel": 232.88,
+   "time": 418.0,
+   "start_d": 16.27,
+   "rcs0": 2605.3,
+   "rcs_end": 2372.4
+  },
+  {
+   "seed": 103,
+   "env": 26,
+   "outcome": "success",
+   "fuel": 312.47,
+   "time": 463.0,
+   "start_d": 21.4,
+   "rcs0": 2078.4,
+   "rcs_end": 1765.9
+  },
+  {
+   "seed": 103,
+   "env": 27,
+   "outcome": "success",
+   "fuel": 513.74,
+   "time": 488.0,
+   "start_d": 29.54,
+   "rcs0": 2863.3,
+   "rcs_end": 2349.6
+  },
+  {
+   "seed": 103,
+   "env": 28,
+   "outcome": "success",
+   "fuel": 294.45,
+   "time": 445.0,
+   "start_d": 17.05,
+   "rcs0": 2184.2,
+   "rcs_end": 1889.8
+  },
+  {
+   "seed": 103,
+   "env": 29,
+   "outcome": "success",
+   "fuel": 278.05,
+   "time": 458.0,
+   "start_d": 18.87,
+   "rcs0": 1843.9,
+   "rcs_end": 1565.9
+  },
+  {
+   "seed": 103,
+   "env": 30,
+   "outcome": "bad_contact",
+   "fuel": 224.21,
+   "time": 403.0,
+   "start_d": 15.04,
+   "rcs0": 2053.1,
+   "rcs_end": 1828.9
+  },
+  {
+   "seed": 103,
+   "env": 31,
+   "outcome": "success",
+   "fuel": 262.02,
+   "time": 437.0,
+   "start_d": 22.88,
+   "rcs0": 2196.4,
+   "rcs_end": 1934.3
+  },
+  {
+   "seed": 103,
+   "env": 32,
+   "outcome": "success",
+   "fuel": 331.88,
+   "time": 473.0,
+   "start_d": 24.36,
+   "rcs0": 2392.4,
+   "rcs_end": 2060.5
+  },
+  {
+   "seed": 103,
+   "env": 33,
+   "outcome": "success",
+   "fuel": 418.46,
+   "time": 493.0,
+   "start_d": 27.87,
+   "rcs0": 2700.5,
+   "rcs_end": 2282.1
+  },
+  {
+   "seed": 103,
+   "env": 34,
+   "outcome": "success",
+   "fuel": 339.62,
+   "time": 455.0,
+   "start_d": 26.86,
+   "rcs0": 2714.5,
+   "rcs_end": 2374.8
+  },
+  {
+   "seed": 103,
+   "env": 35,
+   "outcome": "success",
+   "fuel": 252.9,
+   "time": 436.0,
+   "start_d": 17.99,
+   "rcs0": 2985.8,
+   "rcs_end": 2732.9
+  },
+  {
+   "seed": 103,
+   "env": 36,
+   "outcome": "success",
+   "fuel": 358.63,
+   "time": 491.0,
+   "start_d": 27.64,
+   "rcs0": 2152.6,
+   "rcs_end": 1794.0
+  },
+  {
+   "seed": 103,
+   "env": 37,
+   "outcome": "bad_contact",
+   "fuel": 303.31,
+   "time": 441.0,
+   "start_d": 16.16,
+   "rcs0": 2443.5,
+   "rcs_end": 2140.2
+  },
+  {
+   "seed": 103,
+   "env": 38,
+   "outcome": "success",
+   "fuel": 230.28,
+   "time": 447.0,
+   "start_d": 18.32,
+   "rcs0": 1953.6,
+   "rcs_end": 1723.4
+  },
+  {
+   "seed": 103,
+   "env": 39,
+   "outcome": "success",
+   "fuel": 241.14,
+   "time": 428.0,
+   "start_d": 19.35,
+   "rcs0": 2773.6,
+   "rcs_end": 2532.4
+  },
+  {
+   "seed": 103,
+   "env": 40,
+   "outcome": "bad_contact",
+   "fuel": 412.39,
+   "time": 472.0,
+   "start_d": 28.27,
+   "rcs0": 2579.2,
+   "rcs_end": 2166.9
+  },
+  {
+   "seed": 103,
+   "env": 41,
+   "outcome": "success",
+   "fuel": 315.98,
+   "time": 437.0,
+   "start_d": 22.23,
+   "rcs0": 1836.1,
+   "rcs_end": 1520.1
+  },
+  {
+   "seed": 103,
+   "env": 42,
+   "outcome": "success",
+   "fuel": 248.76,
+   "time": 411.0,
+   "start_d": 16.98,
+   "rcs0": 2225.3,
+   "rcs_end": 1976.5
+  },
+  {
+   "seed": 103,
+   "env": 43,
+   "outcome": "success",
+   "fuel": 322.41,
+   "time": 437.0,
+   "start_d": 26.01,
+   "rcs0": 1922.5,
+   "rcs_end": 1600.1
+  },
+  {
+   "seed": 103,
+   "env": 44,
+   "outcome": "bad_contact",
+   "fuel": 194.07,
+   "time": 427.0,
+   "start_d": 15.55,
+   "rcs0": 1964.4,
+   "rcs_end": 1770.4
+  },
+  {
+   "seed": 103,
+   "env": 45,
+   "outcome": "success",
+   "fuel": 326.11,
+   "time": 454.0,
+   "start_d": 27.44,
+   "rcs0": 2510.0,
+   "rcs_end": 2183.9
+  },
+  {
+   "seed": 103,
+   "env": 46,
+   "outcome": "bad_contact",
+   "fuel": 350.59,
+   "time": 471.0,
+   "start_d": 28.42,
+   "rcs0": 2226.9,
+   "rcs_end": 1876.3
+  },
+  {
+   "seed": 103,
+   "env": 47,
+   "outcome": "bad_contact",
+   "fuel": 534.24,
+   "time": 504.0,
+   "start_d": 26.61,
+   "rcs0": 2062.1,
+   "rcs_end": 1527.8
+  },
+  {
+   "seed": 103,
+   "env": 48,
+   "outcome": "success",
+   "fuel": 290.65,
+   "time": 416.0,
+   "start_d": 17.82,
+   "rcs0": 2910.0,
+   "rcs_end": 2619.3
+  },
+  {
+   "seed": 103,
+   "env": 49,
+   "outcome": "bad_contact",
+   "fuel": 262.05,
+   "time": 410.0,
+   "start_d": 18.89,
+   "rcs0": 1965.7,
+   "rcs_end": 1703.6
+  },
+  {
+   "seed": 103,
+   "env": 50,
+   "outcome": "success",
+   "fuel": 331.09,
+   "time": 449.0,
+   "start_d": 18.56,
+   "rcs0": 2141.8,
+   "rcs_end": 1810.7
+  },
+  {
+   "seed": 103,
+   "env": 51,
+   "outcome": "success",
+   "fuel": 274.96,
+   "time": 434.0,
+   "start_d": 17.79,
+   "rcs0": 2345.3,
+   "rcs_end": 2070.3
+  },
+  {
+   "seed": 103,
+   "env": 52,
+   "outcome": "success",
+   "fuel": 283.86,
+   "time": 417.0,
+   "start_d": 17.85,
+   "rcs0": 2351.5,
+   "rcs_end": 2067.7
+  },
+  {
+   "seed": 103,
+   "env": 53,
+   "outcome": "bad_contact",
+   "fuel": 373.79,
+   "time": 489.0,
+   "start_d": 24.71,
+   "rcs0": 2909.0,
+   "rcs_end": 2535.2
+  },
+  {
+   "seed": 103,
+   "env": 54,
+   "outcome": "success",
+   "fuel": 296.87,
+   "time": 453.0,
+   "start_d": 17.08,
+   "rcs0": 2940.5,
+   "rcs_end": 2643.6
+  },
+  {
+   "seed": 103,
+   "env": 55,
+   "outcome": "success",
+   "fuel": 278.89,
+   "time": 454.0,
+   "start_d": 16.18,
+   "rcs0": 2903.1,
+   "rcs_end": 2624.2
+  },
+  {
+   "seed": 103,
+   "env": 56,
+   "outcome": "success",
+   "fuel": 323.59,
+   "time": 440.0,
+   "start_d": 18.72,
+   "rcs0": 1868.9,
+   "rcs_end": 1545.3
+  },
+  {
+   "seed": 103,
+   "env": 57,
+   "outcome": "bad_contact",
+   "fuel": 322.84,
+   "time": 434.0,
+   "start_d": 21.65,
+   "rcs0": 1805.2,
+   "rcs_end": 1482.3
+  },
+  {
+   "seed": 103,
+   "env": 58,
+   "outcome": "success",
+   "fuel": 248.72,
+   "time": 423.0,
+   "start_d": 16.25,
+   "rcs0": 2582.2,
+   "rcs_end": 2333.5
+  },
+  {
+   "seed": 103,
+   "env": 59,
+   "outcome": "success",
+   "fuel": 264.02,
+   "time": 496.0,
+   "start_d": 19.81,
+   "rcs0": 2998.7,
+   "rcs_end": 2734.6
+  },
+  {
+   "seed": 103,
+   "env": 60,
+   "outcome": "success",
+   "fuel": 411.73,
+   "time": 458.0,
+   "start_d": 25.99,
+   "rcs0": 2205.7,
+   "rcs_end": 1793.9
+  },
+  {
+   "seed": 103,
+   "env": 61,
+   "outcome": "bad_contact",
+   "fuel": 340.78,
+   "time": 474.0,
+   "start_d": 22.08,
+   "rcs0": 2523.8,
+   "rcs_end": 2183.0
+  },
+  {
+   "seed": 103,
+   "env": 62,
+   "outcome": "bad_contact",
+   "fuel": 287.34,
+   "time": 431.0,
+   "start_d": 18.96,
+   "rcs0": 1985.3,
+   "rcs_end": 1697.9
+  },
+  {
+   "seed": 103,
+   "env": 63,
+   "outcome": "success",
+   "fuel": 274.4,
+   "time": 475.0,
+   "start_d": 17.15,
+   "rcs0": 2453.0,
+   "rcs_end": 2178.6
+  },
+  {
+   "seed": 103,
+   "env": 64,
+   "outcome": "success",
+   "fuel": 396.43,
+   "time": 470.0,
+   "start_d": 22.44,
+   "rcs0": 2875.2,
+   "rcs_end": 2478.8
+  },
+  {
+   "seed": 103,
+   "env": 65,
+   "outcome": "success",
+   "fuel": 280.68,
+   "time": 456.0,
+   "start_d": 20.12,
+   "rcs0": 2459.8,
+   "rcs_end": 2179.1
+  },
+  {
+   "seed": 103,
+   "env": 66,
+   "outcome": "success",
+   "fuel": 309.8,
+   "time": 470.0,
+   "start_d": 20.66,
+   "rcs0": 2513.0,
+   "rcs_end": 2203.2
+  },
+  {
+   "seed": 103,
+   "env": 67,
+   "outcome": "success",
+   "fuel": 268.25,
+   "time": 435.0,
+   "start_d": 18.7,
+   "rcs0": 2247.3,
+   "rcs_end": 1979.1
+  },
+  {
+   "seed": 103,
+   "env": 68,
+   "outcome": "bad_contact",
+   "fuel": 395.07,
+   "time": 465.0,
+   "start_d": 22.65,
+   "rcs0": 2426.4,
+   "rcs_end": 2031.3
+  },
+  {
+   "seed": 103,
+   "env": 69,
+   "outcome": "success",
+   "fuel": 247.0,
+   "time": 398.0,
+   "start_d": 15.96,
+   "rcs0": 1946.6,
+   "rcs_end": 1699.6
+  },
+  {
+   "seed": 103,
+   "env": 70,
+   "outcome": "bad_contact",
+   "fuel": 463.96,
+   "time": 457.0,
+   "start_d": 24.39,
+   "rcs0": 1800.7,
+   "rcs_end": 1336.7
+  },
+  {
+   "seed": 103,
+   "env": 71,
+   "outcome": "success",
+   "fuel": 421.25,
+   "time": 453.0,
+   "start_d": 20.3,
+   "rcs0": 2039.5,
+   "rcs_end": 1618.2
+  },
+  {
+   "seed": 103,
+   "env": 72,
+   "outcome": "success",
+   "fuel": 337.55,
+   "time": 469.0,
+   "start_d": 22.34,
+   "rcs0": 2573.7,
+   "rcs_end": 2236.1
+  },
+  {
+   "seed": 103,
+   "env": 73,
+   "outcome": "success",
+   "fuel": 403.97,
+   "time": 539.0,
+   "start_d": 28.88,
+   "rcs0": 2965.2,
+   "rcs_end": 2561.3
+  },
+  {
+   "seed": 103,
+   "env": 74,
+   "outcome": "bad_contact",
+   "fuel": 381.88,
+   "time": 481.0,
+   "start_d": 24.26,
+   "rcs0": 2141.5,
+   "rcs_end": 1759.7
+  },
+  {
+   "seed": 103,
+   "env": 75,
+   "outcome": "bad_contact",
+   "fuel": 216.76,
+   "time": 441.0,
+   "start_d": 15.54,
+   "rcs0": 2239.6,
+   "rcs_end": 2022.9
+  },
+  {
+   "seed": 103,
+   "env": 76,
+   "outcome": "bad_contact",
+   "fuel": 413.99,
+   "time": 490.0,
+   "start_d": 27.36,
+   "rcs0": 2167.5,
+   "rcs_end": 1753.5
+  },
+  {
+   "seed": 103,
+   "env": 77,
+   "outcome": "success",
+   "fuel": 398.07,
+   "time": 484.0,
+   "start_d": 21.85,
+   "rcs0": 2649.2,
+   "rcs_end": 2251.1
+  },
+  {
+   "seed": 103,
+   "env": 78,
+   "outcome": "bad_contact",
+   "fuel": 275.65,
+   "time": 458.0,
+   "start_d": 18.26,
+   "rcs0": 2580.3,
+   "rcs_end": 2304.6
+  },
+  {
+   "seed": 103,
+   "env": 79,
+   "outcome": "success",
+   "fuel": 260.65,
+   "time": 434.0,
+   "start_d": 15.03,
+   "rcs0": 2288.9,
+   "rcs_end": 2028.3
+  },
+  {
+   "seed": 103,
+   "env": 80,
+   "outcome": "bad_contact",
+   "fuel": 323.42,
+   "time": 494.0,
+   "start_d": 24.84,
+   "rcs0": 2256.5,
+   "rcs_end": 1933.1
+  },
+  {
+   "seed": 103,
+   "env": 81,
+   "outcome": "success",
+   "fuel": 292.39,
+   "time": 454.0,
+   "start_d": 17.18,
+   "rcs0": 2043.3,
+   "rcs_end": 1750.9
+  },
+  {
+   "seed": 103,
+   "env": 82,
+   "outcome": "success",
+   "fuel": 204.5,
+   "time": 416.0,
+   "start_d": 18.32,
+   "rcs0": 1936.7,
+   "rcs_end": 1732.2
+  },
+  {
+   "seed": 103,
+   "env": 83,
+   "outcome": "success",
+   "fuel": 342.36,
+   "time": 483.0,
+   "start_d": 22.21,
+   "rcs0": 1922.3,
+   "rcs_end": 1579.9
+  },
+  {
+   "seed": 103,
+   "env": 84,
+   "outcome": "success",
+   "fuel": 315.94,
+   "time": 425.0,
+   "start_d": 18.89,
+   "rcs0": 2630.0,
+   "rcs_end": 2314.1
+  },
+  {
+   "seed": 103,
+   "env": 85,
+   "outcome": "success",
+   "fuel": 269.47,
+   "time": 461.0,
+   "start_d": 20.22,
+   "rcs0": 2124.0,
+   "rcs_end": 1854.6
+  },
+  {
+   "seed": 103,
+   "env": 86,
+   "outcome": "success",
+   "fuel": 230.87,
+   "time": 420.0,
+   "start_d": 17.12,
+   "rcs0": 2269.8,
+   "rcs_end": 2039.0
+  },
+  {
+   "seed": 103,
+   "env": 87,
+   "outcome": "success",
+   "fuel": 239.94,
+   "time": 393.0,
+   "start_d": 16.55,
+   "rcs0": 1946.9,
+   "rcs_end": 1707.0
+  },
+  {
+   "seed": 103,
+   "env": 88,
+   "outcome": "bad_contact",
+   "fuel": 230.31,
+   "time": 423.0,
+   "start_d": 15.86,
+   "rcs0": 2514.2,
+   "rcs_end": 2283.9
+  },
+  {
+   "seed": 103,
+   "env": 89,
+   "outcome": "bad_contact",
+   "fuel": 279.87,
+   "time": 427.0,
+   "start_d": 15.27,
+   "rcs0": 2895.1,
+   "rcs_end": 2615.3
+  },
+  {
+   "seed": 103,
+   "env": 90,
+   "outcome": "success",
+   "fuel": 398.9,
+   "time": 471.0,
+   "start_d": 23.4,
+   "rcs0": 2579.3,
+   "rcs_end": 2180.4
+  },
+  {
+   "seed": 103,
+   "env": 91,
+   "outcome": "bad_contact",
+   "fuel": 311.02,
+   "time": 468.0,
+   "start_d": 26.49,
+   "rcs0": 2866.9,
+   "rcs_end": 2555.9
+  },
+  {
+   "seed": 103,
+   "env": 92,
+   "outcome": "success",
+   "fuel": 499.02,
+   "time": 475.0,
+   "start_d": 24.87,
+   "rcs0": 2010.3,
+   "rcs_end": 1511.3
+  },
+  {
+   "seed": 103,
+   "env": 93,
+   "outcome": "bad_contact",
+   "fuel": 272.83,
+   "time": 415.0,
+   "start_d": 18.02,
+   "rcs0": 2892.6,
+   "rcs_end": 2619.7
+  },
+  {
+   "seed": 103,
+   "env": 94,
+   "outcome": "success",
+   "fuel": 508.61,
+   "time": 524.0,
+   "start_d": 26.91,
+   "rcs0": 1939.0,
+   "rcs_end": 1430.4
+  },
+  {
+   "seed": 103,
+   "env": 95,
+   "outcome": "success",
+   "fuel": 345.93,
+   "time": 484.0,
+   "start_d": 29.47,
+   "rcs0": 2231.3,
+   "rcs_end": 1885.3
+  },
+  {
+   "seed": 103,
+   "env": 96,
+   "outcome": "success",
+   "fuel": 330.16,
+   "time": 453.0,
+   "start_d": 15.05,
+   "rcs0": 2337.9,
+   "rcs_end": 2007.8
+  },
+  {
+   "seed": 103,
+   "env": 97,
+   "outcome": "success",
+   "fuel": 441.32,
+   "time": 509.0,
+   "start_d": 21.82,
+   "rcs0": 2346.3,
+   "rcs_end": 1905.0
+  },
+  {
+   "seed": 103,
+   "env": 98,
+   "outcome": "success",
+   "fuel": 371.36,
+   "time": 471.0,
+   "start_d": 24.14,
+   "rcs0": 2346.1,
+   "rcs_end": 1974.8
+  },
+  {
+   "seed": 103,
+   "env": 99,
+   "outcome": "success",
+   "fuel": 257.07,
+   "time": 417.0,
+   "start_d": 19.55,
+   "rcs0": 2067.6,
+   "rcs_end": 1810.5
+  },
+  {
+   "seed": 103,
+   "env": 100,
+   "outcome": "bad_contact",
+   "fuel": 326.37,
+   "time": 455.0,
+   "start_d": 21.23,
+   "rcs0": 2053.2,
+   "rcs_end": 1726.8
+  },
+  {
+   "seed": 103,
+   "env": 101,
+   "outcome": "success",
+   "fuel": 285.43,
+   "time": 416.0,
+   "start_d": 18.68,
+   "rcs0": 2216.0,
+   "rcs_end": 1930.5
+  },
+  {
+   "seed": 103,
+   "env": 102,
+   "outcome": "bad_contact",
+   "fuel": 439.77,
+   "time": 474.0,
+   "start_d": 20.4,
+   "rcs0": 2012.9,
+   "rcs_end": 1573.1
+  },
+  {
+   "seed": 103,
+   "env": 103,
+   "outcome": "success",
+   "fuel": 281.38,
+   "time": 432.0,
+   "start_d": 17.51,
+   "rcs0": 2771.8,
+   "rcs_end": 2490.4
+  },
+  {
+   "seed": 103,
+   "env": 104,
+   "outcome": "bad_contact",
+   "fuel": 271.51,
+   "time": 464.0,
+   "start_d": 16.03,
+   "rcs0": 2291.2,
+   "rcs_end": 2019.6
+  },
+  {
+   "seed": 103,
+   "env": 105,
+   "outcome": "success",
+   "fuel": 435.0,
+   "time": 467.0,
+   "start_d": 29.66,
+   "rcs0": 2414.6,
+   "rcs_end": 1979.6
+  },
+  {
+   "seed": 103,
+   "env": 106,
+   "outcome": "bad_contact",
+   "fuel": 368.56,
+   "time": 479.0,
+   "start_d": 29.22,
+   "rcs0": 2426.1,
+   "rcs_end": 2057.5
+  },
+  {
+   "seed": 103,
+   "env": 107,
+   "outcome": "bad_contact",
+   "fuel": 310.35,
+   "time": 498.0,
+   "start_d": 15.49,
+   "rcs0": 2000.6,
+   "rcs_end": 1690.2
+  },
+  {
+   "seed": 103,
+   "env": 108,
+   "outcome": "success",
+   "fuel": 368.43,
+   "time": 492.0,
+   "start_d": 24.38,
+   "rcs0": 2854.9,
+   "rcs_end": 2486.5
+  },
+  {
+   "seed": 103,
+   "env": 109,
+   "outcome": "success",
+   "fuel": 544.15,
+   "time": 471.0,
+   "start_d": 27.83,
+   "rcs0": 2086.8,
+   "rcs_end": 1542.7
+  },
+  {
+   "seed": 103,
+   "env": 110,
+   "outcome": "success",
+   "fuel": 433.4,
+   "time": 464.0,
+   "start_d": 19.19,
+   "rcs0": 2836.0,
+   "rcs_end": 2402.6
+  },
+  {
+   "seed": 103,
+   "env": 111,
+   "outcome": "success",
+   "fuel": 416.41,
+   "time": 481.0,
+   "start_d": 24.54,
+   "rcs0": 2096.6,
+   "rcs_end": 1680.2
+  },
+  {
+   "seed": 103,
+   "env": 112,
+   "outcome": "success",
+   "fuel": 475.4,
+   "time": 488.0,
+   "start_d": 26.07,
+   "rcs0": 2373.3,
+   "rcs_end": 1897.9
+  },
+  {
+   "seed": 103,
+   "env": 113,
+   "outcome": "success",
+   "fuel": 322.12,
+   "time": 424.0,
+   "start_d": 18.81,
+   "rcs0": 2566.5,
+   "rcs_end": 2244.4
+  },
+  {
+   "seed": 103,
+   "env": 114,
+   "outcome": "success",
+   "fuel": 427.79,
+   "time": 513.0,
+   "start_d": 20.95,
+   "rcs0": 2900.4,
+   "rcs_end": 2472.6
+  },
+  {
+   "seed": 103,
+   "env": 115,
+   "outcome": "bad_contact",
+   "fuel": 326.22,
+   "time": 459.0,
+   "start_d": 17.96,
+   "rcs0": 2221.7,
+   "rcs_end": 1895.4
+  },
+  {
+   "seed": 103,
+   "env": 116,
+   "outcome": "success",
+   "fuel": 346.71,
+   "time": 466.0,
+   "start_d": 18.96,
+   "rcs0": 2754.6,
+   "rcs_end": 2407.9
+  },
+  {
+   "seed": 103,
+   "env": 117,
+   "outcome": "bad_contact",
+   "fuel": 284.72,
+   "time": 467.0,
+   "start_d": 17.82,
+   "rcs0": 2356.7,
+   "rcs_end": 2072.0
+  },
+  {
+   "seed": 103,
+   "env": 118,
+   "outcome": "success",
+   "fuel": 321.27,
+   "time": 460.0,
+   "start_d": 17.48,
+   "rcs0": 2030.0,
+   "rcs_end": 1708.7
+  },
+  {
+   "seed": 103,
+   "env": 119,
+   "outcome": "success",
+   "fuel": 279.45,
+   "time": 446.0,
+   "start_d": 20.65,
+   "rcs0": 2240.5,
+   "rcs_end": 1961.1
+  },
+  {
+   "seed": 103,
+   "env": 120,
+   "outcome": "success",
+   "fuel": 397.5,
+   "time": 457.0,
+   "start_d": 19.51,
+   "rcs0": 2811.0,
+   "rcs_end": 2413.5
+  },
+  {
+   "seed": 103,
+   "env": 121,
+   "outcome": "bad_contact",
+   "fuel": 362.55,
+   "time": 490.0,
+   "start_d": 26.47,
+   "rcs0": 1819.4,
+   "rcs_end": 1456.9
+  },
+  {
+   "seed": 103,
+   "env": 122,
+   "outcome": "success",
+   "fuel": 267.59,
+   "time": 410.0,
+   "start_d": 16.17,
+   "rcs0": 2831.9,
+   "rcs_end": 2564.3
+  },
+  {
+   "seed": 103,
+   "env": 123,
+   "outcome": "success",
+   "fuel": 376.77,
+   "time": 407.0,
+   "start_d": 17.72,
+   "rcs0": 2771.9,
+   "rcs_end": 2395.2
+  },
+  {
+   "seed": 103,
+   "env": 124,
+   "outcome": "success",
+   "fuel": 449.76,
+   "time": 485.0,
+   "start_d": 27.09,
+   "rcs0": 1862.3,
+   "rcs_end": 1412.5
+  },
+  {
+   "seed": 103,
+   "env": 125,
+   "outcome": "bad_contact",
+   "fuel": 368.81,
+   "time": 485.0,
+   "start_d": 20.59,
+   "rcs0": 2633.1,
+   "rcs_end": 2264.3
+  },
+  {
+   "seed": 103,
+   "env": 126,
+   "outcome": "success",
+   "fuel": 334.41,
+   "time": 485.0,
+   "start_d": 25.7,
+   "rcs0": 2836.6,
+   "rcs_end": 2502.2
+  },
+  {
+   "seed": 103,
+   "env": 127,
+   "outcome": "bad_contact",
+   "fuel": 399.69,
+   "time": 457.0,
+   "start_d": 29.35,
+   "rcs0": 1980.3,
+   "rcs_end": 1580.6
+  }
+ ],
+ "time_s_mean": 460.3793103448637,
+ "time_s_p95": 511.0000000000477,
+ "fuel_kg_mean": 340.96286245707756,
+ "fuel_kg_p95": 488.2010016943191,
+ "plume_pa_mean": 3.0149274358458076,
+ "plume_pa_p95": 3.3324429828517936,
+ "pulses_mean": 1014.6934865900383,
+ "pulses_p95": 1447.0,
+ "min_clear_mean": 1.9813407056072865,
+ "min_clear_p95": 1.9977831188622348,
+ "bad_broken": {
+  "closing": 0,
+  "lat_rate": 0,
+  "lat_rate_cg": 0,
+  "py_rate": 0,
+  "roll_rate": 0,
+  "lateral": 123,
+  "py": 0,
+  "roll": 0
+ },
+ "bad_closing_below_band": 0,
+ "bad_closing_above_band": 0,
+ "bad_closing_mean": 0.036573955444573036,
+ "contact_mean": {
+  "closing": 0.03678104425685778,
+  "closing_lo": 0.0214028087265241,
+  "closing_hi": 0.0428056174530482,
+  "lat_rate": 0.004475454210886488,
+  "lat_rate_cg": 0.005033518415155862,
+  "py_rate": 0.0001348024705906213,
+  "roll_rate": 0.00011890334608210871,
+  "lateral": 0.059884429193198696,
+  "py": 0.0018837711502164402,
+  "roll": 0.0017020039325462738
+ },
+ "contact_p95": {
+  "closing": 0.0403686048841968,
+  "closing_lo": 0.022430845620691843,
+  "closing_hi": 0.044861691241383686,
+  "lat_rate": 0.00847245222600036,
+  "lat_rate_cg": 0.009462172850323749,
+  "py_rate": 0.0002473882720572158,
+  "roll_rate": 0.00027760223610201403,
+  "lateral": 0.0949550122619632,
+  "py": 0.003384071650312134,
+  "roll": 0.004006216118230328
+ },
+ "contacts": 384,
+ "captured_of_good": 1.0,
+ "captured_rate": 0.6796875,
+ "peak_compression": 2009.5772299328655,
+ "peak_tension": 768.4519783888521,
+ "peak_shear": 2078.7329837088496,
+ "peak_bending": 291.6433714774232,
+ "peak_axial": 0.08397636611180627,
+ "peak_lateral": 0.13657743175259757,
+ "preset": "final",
+ "policy": "baseline",
+ "config": "{\"start\": {\"propellant\": [10000.0, 60000.0]}, \"nav\": {\"p_floor\": 0.06, \"p_slope\": 0.006, \"v_floor\": 0.003, \"v_slope\": 6.000000000000001e-05, \"att_deg\": 0.06, \"rate_deg\": 0.006}}",
+ "wall_s": 281.5
+}
